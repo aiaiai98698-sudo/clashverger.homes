@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none" role="img" aria-label="clash订阅软件 站点预览图">
+  <rect width="1200" height="630" fill="#F5F7F7" />
+  <rect x="48" y="48" width="1104" height="534" rx="16" fill="#FFFFFF" stroke="#DCE5E3" stroke-width="2" />
+  <rect x="96" y="100" width="56" height="56" rx="12" fill="#087F73" />
+  <path d="M112 118L124 111L136 118V138L124 145L112 138V118Z" stroke="#FFFFFF" stroke-width="2.5" stroke-linejoin="round" />
+  <circle cx="124" cy="128" r="3.5" fill="#B98A43" stroke="#FFFFFF" stroke-width="1.5" />
+  <text x="172" y="138" fill="#203436" font-family="system-ui, -apple-system, sans-serif" font-size="34" font-weight="700">clash订阅软件 · clashverger.homes</text>
+  <text x="96" y="240" fill="#087F73" font-family="system-ui, -apple-system, sans-serif" font-size="48" font-weight="800">先选对软件，再选适合的订阅服务</text>
+  <text x="96" y="308" fill="#657574" font-family="system-ui, -apple-system, sans-serif" font-size="26">28款客户端档案 · 34家服务商研究 · 231条套餐价格口径 · 兼容矩阵与故障排查</text>
+  <rect x="96" y="380" width="230" height="110" rx="10" fill="#F5F7F7" stroke="#DCE5E3" />
+  <text x="118" y="424" fill="#087F73" font-family="system-ui, sans-serif" font-size="28" font-weight="700">6大平台</text>
+  <text x="118" y="464" fill="#657574" font-family="system-ui, sans-serif" font-size="20">Win / Mac / iOS / Android</text>
+  <rect x="350" y="380" width="230" height="110" rx="10" fill="#F5F7F7" stroke="#DCE5E3" />
+  <text x="372" y="424" fill="#087F73" font-family="system-ui, sans-serif" font-size="28" font-weight="700">统一数据底座</text>
+  <text x="372" y="464" fill="#657574" font-family="system-ui, sans-serif" font-size="20">实付口径与证据分级</text>
+  <rect x="604" y="380" width="230" height="110" rx="10" fill="#F5F7F7" stroke="#DCE5E3" />
+  <text x="626" y="424" fill="#087F73" font-family="system-ui, sans-serif" font-size="28" font-weight="700">10项交互工具</text>
+  <text x="626" y="464" fill="#657574" font-family="system-ui, sans-serif" font-size="20">选型 / 预算 / 诊断助手</text>
+  <rect x="858" y="380" width="246" height="110" rx="10" fill="#101827" stroke="#334155" />
+  <text x="880" y="424" fill="#54C6A0" font-family="system-ui, sans-serif" font-size="26" font-weight="700">第一主推：光速云</text>
+  <text x="880" y="464" fill="#B3C0D1" font-family="system-ui, sans-serif" font-size="20">透明披露 · 实测图溯源</text>
+</svg>

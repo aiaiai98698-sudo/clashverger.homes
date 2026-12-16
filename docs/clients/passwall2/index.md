@@ -1,0 +1,74 @@
+---
+title: "PassWall2下载与使用指南"
+seoTitle: "PassWall2下载与使用指南：LuCI、多核心及访问控制"
+h1: "PassWall2客户端详解：LuCI、多核心及访问控制、安装条件与常见问题"
+description: "了解PassWall2的官方入口、LuCI、多核心及访问控制、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。"
+categoryLabel: "客户端软件档案"
+dataStatus: "vendor_reported"
+schemaType: "SoftwareApplication"
+softwareApp:
+  operatingSystem: "OpenWrt / 路由器"
+answerFirst: "PassWall2是面向OpenWrt的网络配置与连接管理软件档案。本文重点研究LuCI、多核心及访问控制，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。项目说明为OpenWrt LuCI代理应用；原资料记录Xray、sing-box及访问控制。"
+datePublished: "2026-12-16"
+dateModified: "2026-12-16"
+faq:
+  - question: "PassWall2与PassWall是同一个安装包吗？"
+    answer: "不应混同。确认项目名、插件包名、固件及依赖，分别阅读文档并保留恢复方案。"
+  - question: "PassWall2官方下载入口在哪里？"
+    answer: "本次核对的项目或产品页为https://github.com/Openwrt-Passwall/openwrt-passwall2。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。"
+  - question: "PassWall2能使用所有机场套餐吗？"
+    answer: "不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及PassWall2当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。"
+---
+
+# PassWall2客户端详解：LuCI、多核心及访问控制、安装条件与常见问题
+
+> 软件独立研究方向： LuCI、多核心及访问控制 · 官方入口核对日期： 2026-12-09
+
+## 软件基础档案与核心参数
+
+| 档案字段 | 核验记录内容 |
+|---|---|
+| **客户端名称与别名** | PassWall2 / luci-app-passwall2 |
+| **支持平台** | OpenWrt / 路由器（原文范围：OpenWrt） |
+| **底层网络内核** | Xray / sing-box |
+| **支持协议范围** | VLESS、VMess、Trojan、Shadowsocks、Hysteria 2 |
+| **配置与订阅格式** | URI/Base64、订阅链接 |
+| **软件授权与价格** | 开源免费 (GPL-3.0) |
+| **官方项目 / 商店入口** | [https://github.com/Openwrt-Passwall/openwrt-passwall2](https://github.com/Openwrt-Passwall/openwrt-passwall2) |
+
+事实补充与版本动态： 项目说明为OpenWrt LuCI代理应用；原资料记录Xray、sing-box及访问控制。
+
+## 客户端与服务商费用边界
+
+购买或下载 **PassWall2** 仅解决“本地网络配置与代理连接管理软件”问题，软件本身**不包含任何节点或流量服务**。使用前需要准备兼容该软件配置格式（URI/Base64、订阅链接）的合法机场订阅或自建节点配置。
+
+## 分平台安装前核验清单
+
+- **OpenWrt 软路由核查要点**：动手前务必备份当前固件与网络配置；确认路由器 CPU 架构、可用闪存空间、防火墙后端（`firewall4` / `nftables`）与内核依赖。
+
+## 常见机场品牌兼容状态参考
+
+| 服务品牌 | 商业定位 | 兼容性状态 | 备注与限制 |
+|---|---|---|---|
+| [无忧链接](/brands/worryfree/) | 其他收录 | 资料冲突 | 原始资料存在冲突：详细正文标注专属客户端登录，旧汇总曾提及第三方订阅，需购买前核实。 |
+| [Firefly](/brands/firefly/) | 其他收录 | 资料冲突 | 原始资料存在冲突：详细正文标注专属客户端登录，旧汇总曾提及第三方订阅，需购买前核实。 |
+
+## 安全使用与配置迁移原则
+
+1. **订阅凭据保护**：切勿把含个人 Token 的订阅链接发送给陌生网站做格式转换；如必须转换，应在本地受控环境运行。
+2. **仅使用可信官方源**：优先通过上方登记的官方 GitHub Releases 或正版 App Store 产品页获取安装包，本站不托管任何第三方镜像包。
+3. **故障排查入口**：遇到启动异常、节点超时或 TUN 冲突时，可配合[网络故障诊断助手](/tools/diagnostics/)分层排查。
+
+## 常见问题解答
+
+### PassWall2与PassWall是同一个安装包吗？
+
+不应混同。确认项目名、插件包名、固件及依赖，分别阅读文档并保留恢复方案。
+
+### PassWall2官方下载入口在哪里？
+
+本次核对的项目或产品页为 [https://github.com/Openwrt-Passwall/openwrt-passwall2](https://github.com/Openwrt-Passwall/openwrt-passwall2) 。应根据实际系统、架构及发行版选择相应入口，安装前核实发布者及文件完整性；本站不提供未经核实的镜像。
+
+### PassWall2能使用所有机场套餐吗？
+
+不能保证。需要同时核对机场是否提供第三方订阅、具体套餐权限以及PassWall2当前版本支持的格式和协议；仅有品牌宣传或同类软件支持记录时，应保留未知状态。

@@ -1,0 +1,6666 @@
+[
+  {
+    "brandId": "guangsuyun",
+    "clientId": "clash-verge-rev",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "guangsuyun",
+    "clientId": "v2rayn",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "guangsuyun",
+    "clientId": "flclash",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "guangsuyun",
+    "clientId": "clash-nyanpasu",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "guangsuyun",
+    "clientId": "hiddify",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "guangsuyun",
+    "clientId": "karing",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "guangsuyun",
+    "clientId": "clash-mi",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "guangsuyun",
+    "clientId": "clash-party",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "guangsuyun",
+    "clientId": "v2rayng",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "guangsuyun",
+    "clientId": "clash-meta-for-android",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "guangsuyun",
+    "clientId": "nekobox-android",
+    "status": "unverified",
+    "note": "[注意：该客户端已于2026-11-21归档] 品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "guangsuyun",
+    "clientId": "sing-box-android",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "guangsuyun",
+    "clientId": "shadowrocket",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "guangsuyun",
+    "clientId": "stash",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "guangsuyun",
+    "clientId": "quantumult-x",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "guangsuyun",
+    "clientId": "surge-ios",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "guangsuyun",
+    "clientId": "sing-box-ios",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "guangsuyun",
+    "clientId": "streisand",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "guangsuyun",
+    "clientId": "potatso",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "guangsuyun",
+    "clientId": "oneclick",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "guangsuyun",
+    "clientId": "surge-mac",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "guangsuyun",
+    "clientId": "sing-box-macos",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "guangsuyun",
+    "clientId": "v2raya",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "guangsuyun",
+    "clientId": "sing-box-desktop",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "guangsuyun",
+    "clientId": "openclash",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "guangsuyun",
+    "clientId": "passwall2",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "guangsuyun",
+    "clientId": "nikki",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "guangsuyun",
+    "clientId": "homeproxy",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "twilight",
+    "clientId": "clash-verge-rev",
+    "status": "vendor_reported",
+    "note": "品牌资料记载提供第三方订阅，需核对协议（如 VLESS/Trojan/SS）与客户端内核版本。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "twilight",
+    "clientId": "v2rayn",
+    "status": "vendor_reported",
+    "note": "品牌资料记载提供第三方订阅，需核对协议（如 VLESS/Trojan/SS）与客户端内核版本。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "twilight",
+    "clientId": "flclash",
+    "status": "vendor_reported",
+    "note": "品牌资料记载提供第三方订阅，需核对协议（如 VLESS/Trojan/SS）与客户端内核版本。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "twilight",
+    "clientId": "clash-nyanpasu",
+    "status": "vendor_reported",
+    "note": "品牌资料记载提供第三方订阅，需核对协议（如 VLESS/Trojan/SS）与客户端内核版本。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "twilight",
+    "clientId": "hiddify",
+    "status": "vendor_reported",
+    "note": "品牌资料记载提供第三方订阅，需核对协议（如 VLESS/Trojan/SS）与客户端内核版本。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "twilight",
+    "clientId": "karing",
+    "status": "vendor_reported",
+    "note": "品牌资料记载提供第三方订阅，需核对协议（如 VLESS/Trojan/SS）与客户端内核版本。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "twilight",
+    "clientId": "clash-mi",
+    "status": "vendor_reported",
+    "note": "品牌资料记载提供第三方订阅，需核对协议（如 VLESS/Trojan/SS）与客户端内核版本。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "twilight",
+    "clientId": "clash-party",
+    "status": "vendor_reported",
+    "note": "品牌资料记载提供第三方订阅，需核对协议（如 VLESS/Trojan/SS）与客户端内核版本。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "twilight",
+    "clientId": "v2rayng",
+    "status": "unverified",
+    "note": "未在品牌原始资料中明确列出，保留未核验状态。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "twilight",
+    "clientId": "clash-meta-for-android",
+    "status": "vendor_reported",
+    "note": "品牌资料记载提供第三方订阅，需核对协议（如 VLESS/Trojan/SS）与客户端内核版本。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "twilight",
+    "clientId": "nekobox-android",
+    "status": "unverified",
+    "note": "[注意：该客户端已于2026-11-21归档] 未在品牌原始资料中明确列出，保留未核验状态。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "twilight",
+    "clientId": "sing-box-android",
+    "status": "unverified",
+    "note": "未在品牌原始资料中明确列出，保留未核验状态。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "twilight",
+    "clientId": "shadowrocket",
+    "status": "vendor_reported",
+    "note": "品牌资料记载提供第三方订阅，需核对协议（如 VLESS/Trojan/SS）与客户端内核版本。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "twilight",
+    "clientId": "stash",
+    "status": "vendor_reported",
+    "note": "品牌资料记载提供第三方订阅，需核对协议（如 VLESS/Trojan/SS）与客户端内核版本。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "twilight",
+    "clientId": "quantumult-x",
+    "status": "unverified",
+    "note": "未在品牌原始资料中明确列出，保留未核验状态。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "twilight",
+    "clientId": "surge-ios",
+    "status": "unverified",
+    "note": "未在品牌原始资料中明确列出，保留未核验状态。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "twilight",
+    "clientId": "sing-box-ios",
+    "status": "unverified",
+    "note": "未在品牌原始资料中明确列出，保留未核验状态。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "twilight",
+    "clientId": "streisand",
+    "status": "unverified",
+    "note": "未在品牌原始资料中明确列出，保留未核验状态。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "twilight",
+    "clientId": "potatso",
+    "status": "vendor_reported",
+    "note": "品牌资料记载提供第三方订阅，需核对协议（如 VLESS/Trojan/SS）与客户端内核版本。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "twilight",
+    "clientId": "oneclick",
+    "status": "unverified",
+    "note": "未在品牌原始资料中明确列出，保留未核验状态。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "twilight",
+    "clientId": "surge-mac",
+    "status": "unverified",
+    "note": "未在品牌原始资料中明确列出，保留未核验状态。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "twilight",
+    "clientId": "sing-box-macos",
+    "status": "unverified",
+    "note": "未在品牌原始资料中明确列出，保留未核验状态。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "twilight",
+    "clientId": "v2raya",
+    "status": "unverified",
+    "note": "未在品牌原始资料中明确列出，保留未核验状态。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "twilight",
+    "clientId": "sing-box-desktop",
+    "status": "unverified",
+    "note": "未在品牌原始资料中明确列出，保留未核验状态。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "twilight",
+    "clientId": "openclash",
+    "status": "vendor_reported",
+    "note": "品牌资料记载提供第三方订阅，需核对协议（如 VLESS/Trojan/SS）与客户端内核版本。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "twilight",
+    "clientId": "passwall2",
+    "status": "unverified",
+    "note": "未在品牌原始资料中明确列出，保留未核验状态。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "twilight",
+    "clientId": "nikki",
+    "status": "vendor_reported",
+    "note": "品牌资料记载提供第三方订阅，需核对协议（如 VLESS/Trojan/SS）与客户端内核版本。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "twilight",
+    "clientId": "homeproxy",
+    "status": "unverified",
+    "note": "未在品牌原始资料中明确列出，保留未核验状态。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "flycat",
+    "clientId": "clash-verge-rev",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "flycat",
+    "clientId": "v2rayn",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "flycat",
+    "clientId": "flclash",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "flycat",
+    "clientId": "clash-nyanpasu",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "flycat",
+    "clientId": "hiddify",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "flycat",
+    "clientId": "karing",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "flycat",
+    "clientId": "clash-mi",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "flycat",
+    "clientId": "clash-party",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "flycat",
+    "clientId": "v2rayng",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "flycat",
+    "clientId": "clash-meta-for-android",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "flycat",
+    "clientId": "nekobox-android",
+    "status": "unverified",
+    "note": "[注意：该客户端已于2026-11-21归档] 品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "flycat",
+    "clientId": "sing-box-android",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "flycat",
+    "clientId": "shadowrocket",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "flycat",
+    "clientId": "stash",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "flycat",
+    "clientId": "quantumult-x",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "flycat",
+    "clientId": "surge-ios",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "flycat",
+    "clientId": "sing-box-ios",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "flycat",
+    "clientId": "streisand",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "flycat",
+    "clientId": "potatso",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "flycat",
+    "clientId": "oneclick",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "flycat",
+    "clientId": "surge-mac",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "flycat",
+    "clientId": "sing-box-macos",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "flycat",
+    "clientId": "v2raya",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "flycat",
+    "clientId": "sing-box-desktop",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "flycat",
+    "clientId": "openclash",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "flycat",
+    "clientId": "passwall2",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "flycat",
+    "clientId": "nikki",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "flycat",
+    "clientId": "homeproxy",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "breezenet",
+    "clientId": "clash-verge-rev",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "breezenet",
+    "clientId": "v2rayn",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "breezenet",
+    "clientId": "flclash",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "breezenet",
+    "clientId": "clash-nyanpasu",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "breezenet",
+    "clientId": "hiddify",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "breezenet",
+    "clientId": "karing",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "breezenet",
+    "clientId": "clash-mi",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "breezenet",
+    "clientId": "clash-party",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "breezenet",
+    "clientId": "v2rayng",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "breezenet",
+    "clientId": "clash-meta-for-android",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "breezenet",
+    "clientId": "nekobox-android",
+    "status": "unverified",
+    "note": "[注意：该客户端已于2026-11-21归档] 原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "breezenet",
+    "clientId": "sing-box-android",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "breezenet",
+    "clientId": "shadowrocket",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "breezenet",
+    "clientId": "stash",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "breezenet",
+    "clientId": "quantumult-x",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "breezenet",
+    "clientId": "surge-ios",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "breezenet",
+    "clientId": "sing-box-ios",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "breezenet",
+    "clientId": "streisand",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "breezenet",
+    "clientId": "potatso",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "breezenet",
+    "clientId": "oneclick",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "breezenet",
+    "clientId": "surge-mac",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "breezenet",
+    "clientId": "sing-box-macos",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "breezenet",
+    "clientId": "v2raya",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "breezenet",
+    "clientId": "sing-box-desktop",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "breezenet",
+    "clientId": "openclash",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "breezenet",
+    "clientId": "passwall2",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "breezenet",
+    "clientId": "nikki",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "breezenet",
+    "clientId": "homeproxy",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "dalaoyun",
+    "clientId": "clash-verge-rev",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "dalaoyun",
+    "clientId": "v2rayn",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "dalaoyun",
+    "clientId": "flclash",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "dalaoyun",
+    "clientId": "clash-nyanpasu",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "dalaoyun",
+    "clientId": "hiddify",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "dalaoyun",
+    "clientId": "karing",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "dalaoyun",
+    "clientId": "clash-mi",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "dalaoyun",
+    "clientId": "clash-party",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "dalaoyun",
+    "clientId": "v2rayng",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "dalaoyun",
+    "clientId": "clash-meta-for-android",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "dalaoyun",
+    "clientId": "nekobox-android",
+    "status": "unverified",
+    "note": "[注意：该客户端已于2026-11-21归档] 品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "dalaoyun",
+    "clientId": "sing-box-android",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "dalaoyun",
+    "clientId": "shadowrocket",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "dalaoyun",
+    "clientId": "stash",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "dalaoyun",
+    "clientId": "quantumult-x",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "dalaoyun",
+    "clientId": "surge-ios",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "dalaoyun",
+    "clientId": "sing-box-ios",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "dalaoyun",
+    "clientId": "streisand",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "dalaoyun",
+    "clientId": "potatso",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "dalaoyun",
+    "clientId": "oneclick",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "dalaoyun",
+    "clientId": "surge-mac",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "dalaoyun",
+    "clientId": "sing-box-macos",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "dalaoyun",
+    "clientId": "v2raya",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "dalaoyun",
+    "clientId": "sing-box-desktop",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "dalaoyun",
+    "clientId": "openclash",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "dalaoyun",
+    "clientId": "passwall2",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "dalaoyun",
+    "clientId": "nikki",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "dalaoyun",
+    "clientId": "homeproxy",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "xingdaomeng",
+    "clientId": "clash-verge-rev",
+    "status": "vendor_reported",
+    "note": "品牌资料记载提供第三方订阅，需核对协议（如 VLESS/Trojan/SS）与客户端内核版本。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "xingdaomeng",
+    "clientId": "v2rayn",
+    "status": "vendor_reported",
+    "note": "品牌资料记载提供第三方订阅，需核对协议（如 VLESS/Trojan/SS）与客户端内核版本。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "xingdaomeng",
+    "clientId": "flclash",
+    "status": "vendor_reported",
+    "note": "品牌资料记载提供第三方订阅，需核对协议（如 VLESS/Trojan/SS）与客户端内核版本。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "xingdaomeng",
+    "clientId": "clash-nyanpasu",
+    "status": "vendor_reported",
+    "note": "品牌资料记载提供第三方订阅，需核对协议（如 VLESS/Trojan/SS）与客户端内核版本。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "xingdaomeng",
+    "clientId": "hiddify",
+    "status": "vendor_reported",
+    "note": "品牌资料记载提供第三方订阅，需核对协议（如 VLESS/Trojan/SS）与客户端内核版本。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "xingdaomeng",
+    "clientId": "karing",
+    "status": "vendor_reported",
+    "note": "品牌资料记载提供第三方订阅，需核对协议（如 VLESS/Trojan/SS）与客户端内核版本。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "xingdaomeng",
+    "clientId": "clash-mi",
+    "status": "vendor_reported",
+    "note": "品牌资料记载提供第三方订阅，需核对协议（如 VLESS/Trojan/SS）与客户端内核版本。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "xingdaomeng",
+    "clientId": "clash-party",
+    "status": "vendor_reported",
+    "note": "品牌资料记载提供第三方订阅，需核对协议（如 VLESS/Trojan/SS）与客户端内核版本。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "xingdaomeng",
+    "clientId": "v2rayng",
+    "status": "unverified",
+    "note": "未在品牌原始资料中明确列出，保留未核验状态。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "xingdaomeng",
+    "clientId": "clash-meta-for-android",
+    "status": "vendor_reported",
+    "note": "品牌资料记载提供第三方订阅，需核对协议（如 VLESS/Trojan/SS）与客户端内核版本。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "xingdaomeng",
+    "clientId": "nekobox-android",
+    "status": "unverified",
+    "note": "[注意：该客户端已于2026-11-21归档] 未在品牌原始资料中明确列出，保留未核验状态。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "xingdaomeng",
+    "clientId": "sing-box-android",
+    "status": "unverified",
+    "note": "未在品牌原始资料中明确列出，保留未核验状态。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "xingdaomeng",
+    "clientId": "shadowrocket",
+    "status": "vendor_reported",
+    "note": "品牌资料记载提供第三方订阅，需核对协议（如 VLESS/Trojan/SS）与客户端内核版本。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "xingdaomeng",
+    "clientId": "stash",
+    "status": "vendor_reported",
+    "note": "品牌资料记载提供第三方订阅，需核对协议（如 VLESS/Trojan/SS）与客户端内核版本。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "xingdaomeng",
+    "clientId": "quantumult-x",
+    "status": "unverified",
+    "note": "未在品牌原始资料中明确列出，保留未核验状态。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "xingdaomeng",
+    "clientId": "surge-ios",
+    "status": "unverified",
+    "note": "未在品牌原始资料中明确列出，保留未核验状态。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "xingdaomeng",
+    "clientId": "sing-box-ios",
+    "status": "unverified",
+    "note": "未在品牌原始资料中明确列出，保留未核验状态。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "xingdaomeng",
+    "clientId": "streisand",
+    "status": "unverified",
+    "note": "未在品牌原始资料中明确列出，保留未核验状态。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "xingdaomeng",
+    "clientId": "potatso",
+    "status": "vendor_reported",
+    "note": "品牌资料记载提供第三方订阅，需核对协议（如 VLESS/Trojan/SS）与客户端内核版本。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "xingdaomeng",
+    "clientId": "oneclick",
+    "status": "unverified",
+    "note": "未在品牌原始资料中明确列出，保留未核验状态。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "xingdaomeng",
+    "clientId": "surge-mac",
+    "status": "unverified",
+    "note": "未在品牌原始资料中明确列出，保留未核验状态。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "xingdaomeng",
+    "clientId": "sing-box-macos",
+    "status": "unverified",
+    "note": "未在品牌原始资料中明确列出，保留未核验状态。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "xingdaomeng",
+    "clientId": "v2raya",
+    "status": "unverified",
+    "note": "未在品牌原始资料中明确列出，保留未核验状态。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "xingdaomeng",
+    "clientId": "sing-box-desktop",
+    "status": "unverified",
+    "note": "未在品牌原始资料中明确列出，保留未核验状态。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "xingdaomeng",
+    "clientId": "openclash",
+    "status": "vendor_reported",
+    "note": "品牌资料记载提供第三方订阅，需核对协议（如 VLESS/Trojan/SS）与客户端内核版本。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "xingdaomeng",
+    "clientId": "passwall2",
+    "status": "unverified",
+    "note": "未在品牌原始资料中明确列出，保留未核验状态。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "xingdaomeng",
+    "clientId": "nikki",
+    "status": "vendor_reported",
+    "note": "品牌资料记载提供第三方订阅，需核对协议（如 VLESS/Trojan/SS）与客户端内核版本。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "xingdaomeng",
+    "clientId": "homeproxy",
+    "status": "unverified",
+    "note": "未在品牌原始资料中明确列出，保留未核验状态。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "jilianyun",
+    "clientId": "clash-verge-rev",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "jilianyun",
+    "clientId": "v2rayn",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "jilianyun",
+    "clientId": "flclash",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "jilianyun",
+    "clientId": "clash-nyanpasu",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "jilianyun",
+    "clientId": "hiddify",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "jilianyun",
+    "clientId": "karing",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "jilianyun",
+    "clientId": "clash-mi",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "jilianyun",
+    "clientId": "clash-party",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "jilianyun",
+    "clientId": "v2rayng",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "jilianyun",
+    "clientId": "clash-meta-for-android",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "jilianyun",
+    "clientId": "nekobox-android",
+    "status": "not_supported",
+    "note": "[注意：该客户端已于2026-11-21归档] 品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "jilianyun",
+    "clientId": "sing-box-android",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "jilianyun",
+    "clientId": "shadowrocket",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "jilianyun",
+    "clientId": "stash",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "jilianyun",
+    "clientId": "quantumult-x",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "jilianyun",
+    "clientId": "surge-ios",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "jilianyun",
+    "clientId": "sing-box-ios",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "jilianyun",
+    "clientId": "streisand",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "jilianyun",
+    "clientId": "potatso",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "jilianyun",
+    "clientId": "oneclick",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "jilianyun",
+    "clientId": "surge-mac",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "jilianyun",
+    "clientId": "sing-box-macos",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "jilianyun",
+    "clientId": "v2raya",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "jilianyun",
+    "clientId": "sing-box-desktop",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "jilianyun",
+    "clientId": "openclash",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "jilianyun",
+    "clientId": "passwall2",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "jilianyun",
+    "clientId": "nikki",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "jilianyun",
+    "clientId": "homeproxy",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "speedworld",
+    "clientId": "clash-verge-rev",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "speedworld",
+    "clientId": "v2rayn",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "speedworld",
+    "clientId": "flclash",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "speedworld",
+    "clientId": "clash-nyanpasu",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "speedworld",
+    "clientId": "hiddify",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "speedworld",
+    "clientId": "karing",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "speedworld",
+    "clientId": "clash-mi",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "speedworld",
+    "clientId": "clash-party",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "speedworld",
+    "clientId": "v2rayng",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "speedworld",
+    "clientId": "clash-meta-for-android",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "speedworld",
+    "clientId": "nekobox-android",
+    "status": "unverified",
+    "note": "[注意：该客户端已于2026-11-21归档] 品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "speedworld",
+    "clientId": "sing-box-android",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "speedworld",
+    "clientId": "shadowrocket",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "speedworld",
+    "clientId": "stash",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "speedworld",
+    "clientId": "quantumult-x",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "speedworld",
+    "clientId": "surge-ios",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "speedworld",
+    "clientId": "sing-box-ios",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "speedworld",
+    "clientId": "streisand",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "speedworld",
+    "clientId": "potatso",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "speedworld",
+    "clientId": "oneclick",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "speedworld",
+    "clientId": "surge-mac",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "speedworld",
+    "clientId": "sing-box-macos",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "speedworld",
+    "clientId": "v2raya",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "speedworld",
+    "clientId": "sing-box-desktop",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "speedworld",
+    "clientId": "openclash",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "speedworld",
+    "clientId": "passwall2",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "speedworld",
+    "clientId": "nikki",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "speedworld",
+    "clientId": "homeproxy",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "invisible",
+    "clientId": "clash-verge-rev",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "invisible",
+    "clientId": "v2rayn",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "invisible",
+    "clientId": "flclash",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "invisible",
+    "clientId": "clash-nyanpasu",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "invisible",
+    "clientId": "hiddify",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "invisible",
+    "clientId": "karing",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "invisible",
+    "clientId": "clash-mi",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "invisible",
+    "clientId": "clash-party",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "invisible",
+    "clientId": "v2rayng",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "invisible",
+    "clientId": "clash-meta-for-android",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "invisible",
+    "clientId": "nekobox-android",
+    "status": "not_supported",
+    "note": "[注意：该客户端已于2026-11-21归档] 品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "invisible",
+    "clientId": "sing-box-android",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "invisible",
+    "clientId": "shadowrocket",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "invisible",
+    "clientId": "stash",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "invisible",
+    "clientId": "quantumult-x",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "invisible",
+    "clientId": "surge-ios",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "invisible",
+    "clientId": "sing-box-ios",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "invisible",
+    "clientId": "streisand",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "invisible",
+    "clientId": "potatso",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "invisible",
+    "clientId": "oneclick",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "invisible",
+    "clientId": "surge-mac",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "invisible",
+    "clientId": "sing-box-macos",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "invisible",
+    "clientId": "v2raya",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "invisible",
+    "clientId": "sing-box-desktop",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "invisible",
+    "clientId": "openclash",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "invisible",
+    "clientId": "passwall2",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "invisible",
+    "clientId": "nikki",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "invisible",
+    "clientId": "homeproxy",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "u1s1",
+    "clientId": "clash-verge-rev",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "u1s1",
+    "clientId": "v2rayn",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "u1s1",
+    "clientId": "flclash",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "u1s1",
+    "clientId": "clash-nyanpasu",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "u1s1",
+    "clientId": "hiddify",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "u1s1",
+    "clientId": "karing",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "u1s1",
+    "clientId": "clash-mi",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "u1s1",
+    "clientId": "clash-party",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "u1s1",
+    "clientId": "v2rayng",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "u1s1",
+    "clientId": "clash-meta-for-android",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "u1s1",
+    "clientId": "nekobox-android",
+    "status": "unverified",
+    "note": "[注意：该客户端已于2026-11-21归档] 原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "u1s1",
+    "clientId": "sing-box-android",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "u1s1",
+    "clientId": "shadowrocket",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "u1s1",
+    "clientId": "stash",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "u1s1",
+    "clientId": "quantumult-x",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "u1s1",
+    "clientId": "surge-ios",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "u1s1",
+    "clientId": "sing-box-ios",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "u1s1",
+    "clientId": "streisand",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "u1s1",
+    "clientId": "potatso",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "u1s1",
+    "clientId": "oneclick",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "u1s1",
+    "clientId": "surge-mac",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "u1s1",
+    "clientId": "sing-box-macos",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "u1s1",
+    "clientId": "v2raya",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "u1s1",
+    "clientId": "sing-box-desktop",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "u1s1",
+    "clientId": "openclash",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "u1s1",
+    "clientId": "passwall2",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "u1s1",
+    "clientId": "nikki",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "u1s1",
+    "clientId": "homeproxy",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "weitu",
+    "clientId": "clash-verge-rev",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "weitu",
+    "clientId": "v2rayn",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "weitu",
+    "clientId": "flclash",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "weitu",
+    "clientId": "clash-nyanpasu",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "weitu",
+    "clientId": "hiddify",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "weitu",
+    "clientId": "karing",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "weitu",
+    "clientId": "clash-mi",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "weitu",
+    "clientId": "clash-party",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "weitu",
+    "clientId": "v2rayng",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "weitu",
+    "clientId": "clash-meta-for-android",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "weitu",
+    "clientId": "nekobox-android",
+    "status": "unverified",
+    "note": "[注意：该客户端已于2026-11-21归档] 原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "weitu",
+    "clientId": "sing-box-android",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "weitu",
+    "clientId": "shadowrocket",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "weitu",
+    "clientId": "stash",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "weitu",
+    "clientId": "quantumult-x",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "weitu",
+    "clientId": "surge-ios",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "weitu",
+    "clientId": "sing-box-ios",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "weitu",
+    "clientId": "streisand",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "weitu",
+    "clientId": "potatso",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "weitu",
+    "clientId": "oneclick",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "weitu",
+    "clientId": "surge-mac",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "weitu",
+    "clientId": "sing-box-macos",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "weitu",
+    "clientId": "v2raya",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "weitu",
+    "clientId": "sing-box-desktop",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "weitu",
+    "clientId": "openclash",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "weitu",
+    "clientId": "passwall2",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "weitu",
+    "clientId": "nikki",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "weitu",
+    "clientId": "homeproxy",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "guangnianti",
+    "clientId": "clash-verge-rev",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "guangnianti",
+    "clientId": "v2rayn",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "guangnianti",
+    "clientId": "flclash",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "guangnianti",
+    "clientId": "clash-nyanpasu",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "guangnianti",
+    "clientId": "hiddify",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "guangnianti",
+    "clientId": "karing",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "guangnianti",
+    "clientId": "clash-mi",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "guangnianti",
+    "clientId": "clash-party",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "guangnianti",
+    "clientId": "v2rayng",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "guangnianti",
+    "clientId": "clash-meta-for-android",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "guangnianti",
+    "clientId": "nekobox-android",
+    "status": "unverified",
+    "note": "[注意：该客户端已于2026-11-21归档] 品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "guangnianti",
+    "clientId": "sing-box-android",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "guangnianti",
+    "clientId": "shadowrocket",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "guangnianti",
+    "clientId": "stash",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "guangnianti",
+    "clientId": "quantumult-x",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "guangnianti",
+    "clientId": "surge-ios",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "guangnianti",
+    "clientId": "sing-box-ios",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "guangnianti",
+    "clientId": "streisand",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "guangnianti",
+    "clientId": "potatso",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "guangnianti",
+    "clientId": "oneclick",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "guangnianti",
+    "clientId": "surge-mac",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "guangnianti",
+    "clientId": "sing-box-macos",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "guangnianti",
+    "clientId": "v2raya",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "guangnianti",
+    "clientId": "sing-box-desktop",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "guangnianti",
+    "clientId": "openclash",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "guangnianti",
+    "clientId": "passwall2",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "guangnianti",
+    "clientId": "nikki",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "guangnianti",
+    "clientId": "homeproxy",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "kuaili",
+    "clientId": "clash-verge-rev",
+    "status": "conditional",
+    "note": "注意限制：快狸资料注明仅一次性流量套餐提供第三方订阅链接，常规月付使用专属客户端。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "kuaili",
+    "clientId": "v2rayn",
+    "status": "conditional",
+    "note": "注意限制：快狸资料注明仅一次性流量套餐提供第三方订阅链接，常规月付使用专属客户端。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "kuaili",
+    "clientId": "flclash",
+    "status": "conditional",
+    "note": "注意限制：快狸资料注明仅一次性流量套餐提供第三方订阅链接，常规月付使用专属客户端。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "kuaili",
+    "clientId": "clash-nyanpasu",
+    "status": "conditional",
+    "note": "注意限制：快狸资料注明仅一次性流量套餐提供第三方订阅链接，常规月付使用专属客户端。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "kuaili",
+    "clientId": "hiddify",
+    "status": "conditional",
+    "note": "注意限制：快狸资料注明仅一次性流量套餐提供第三方订阅链接，常规月付使用专属客户端。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "kuaili",
+    "clientId": "karing",
+    "status": "conditional",
+    "note": "注意限制：快狸资料注明仅一次性流量套餐提供第三方订阅链接，常规月付使用专属客户端。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "kuaili",
+    "clientId": "clash-mi",
+    "status": "conditional",
+    "note": "注意限制：快狸资料注明仅一次性流量套餐提供第三方订阅链接，常规月付使用专属客户端。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "kuaili",
+    "clientId": "clash-party",
+    "status": "conditional",
+    "note": "注意限制：快狸资料注明仅一次性流量套餐提供第三方订阅链接，常规月付使用专属客户端。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "kuaili",
+    "clientId": "v2rayng",
+    "status": "not_supported",
+    "note": "常规套餐限制为专属客户端登录。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "kuaili",
+    "clientId": "clash-meta-for-android",
+    "status": "conditional",
+    "note": "注意限制：快狸资料注明仅一次性流量套餐提供第三方订阅链接，常规月付使用专属客户端。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "kuaili",
+    "clientId": "nekobox-android",
+    "status": "not_supported",
+    "note": "[注意：该客户端已于2026-11-21归档] 常规套餐限制为专属客户端登录。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "kuaili",
+    "clientId": "sing-box-android",
+    "status": "not_supported",
+    "note": "常规套餐限制为专属客户端登录。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "kuaili",
+    "clientId": "shadowrocket",
+    "status": "conditional",
+    "note": "注意限制：快狸资料注明仅一次性流量套餐提供第三方订阅链接，常规月付使用专属客户端。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "kuaili",
+    "clientId": "stash",
+    "status": "conditional",
+    "note": "注意限制：快狸资料注明仅一次性流量套餐提供第三方订阅链接，常规月付使用专属客户端。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "kuaili",
+    "clientId": "quantumult-x",
+    "status": "not_supported",
+    "note": "常规套餐限制为专属客户端登录。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "kuaili",
+    "clientId": "surge-ios",
+    "status": "not_supported",
+    "note": "常规套餐限制为专属客户端登录。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "kuaili",
+    "clientId": "sing-box-ios",
+    "status": "not_supported",
+    "note": "常规套餐限制为专属客户端登录。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "kuaili",
+    "clientId": "streisand",
+    "status": "not_supported",
+    "note": "常规套餐限制为专属客户端登录。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "kuaili",
+    "clientId": "potatso",
+    "status": "conditional",
+    "note": "注意限制：快狸资料注明仅一次性流量套餐提供第三方订阅链接，常规月付使用专属客户端。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "kuaili",
+    "clientId": "oneclick",
+    "status": "not_supported",
+    "note": "常规套餐限制为专属客户端登录。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "kuaili",
+    "clientId": "surge-mac",
+    "status": "not_supported",
+    "note": "常规套餐限制为专属客户端登录。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "kuaili",
+    "clientId": "sing-box-macos",
+    "status": "not_supported",
+    "note": "常规套餐限制为专属客户端登录。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "kuaili",
+    "clientId": "v2raya",
+    "status": "not_supported",
+    "note": "常规套餐限制为专属客户端登录。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "kuaili",
+    "clientId": "sing-box-desktop",
+    "status": "not_supported",
+    "note": "常规套餐限制为专属客户端登录。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "kuaili",
+    "clientId": "openclash",
+    "status": "conditional",
+    "note": "注意限制：快狸资料注明仅一次性流量套餐提供第三方订阅链接，常规月付使用专属客户端。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "kuaili",
+    "clientId": "passwall2",
+    "status": "not_supported",
+    "note": "常规套餐限制为专属客户端登录。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "kuaili",
+    "clientId": "nikki",
+    "status": "conditional",
+    "note": "注意限制：快狸资料注明仅一次性流量套餐提供第三方订阅链接，常规月付使用专属客户端。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "kuaili",
+    "clientId": "homeproxy",
+    "status": "not_supported",
+    "note": "常规套餐限制为专属客户端登录。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "ermaoyun",
+    "clientId": "clash-verge-rev",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "ermaoyun",
+    "clientId": "v2rayn",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "ermaoyun",
+    "clientId": "flclash",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "ermaoyun",
+    "clientId": "clash-nyanpasu",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "ermaoyun",
+    "clientId": "hiddify",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "ermaoyun",
+    "clientId": "karing",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "ermaoyun",
+    "clientId": "clash-mi",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "ermaoyun",
+    "clientId": "clash-party",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "ermaoyun",
+    "clientId": "v2rayng",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "ermaoyun",
+    "clientId": "clash-meta-for-android",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "ermaoyun",
+    "clientId": "nekobox-android",
+    "status": "unverified",
+    "note": "[注意：该客户端已于2026-11-21归档] 原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "ermaoyun",
+    "clientId": "sing-box-android",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "ermaoyun",
+    "clientId": "shadowrocket",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "ermaoyun",
+    "clientId": "stash",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "ermaoyun",
+    "clientId": "quantumult-x",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "ermaoyun",
+    "clientId": "surge-ios",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "ermaoyun",
+    "clientId": "sing-box-ios",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "ermaoyun",
+    "clientId": "streisand",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "ermaoyun",
+    "clientId": "potatso",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "ermaoyun",
+    "clientId": "oneclick",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "ermaoyun",
+    "clientId": "surge-mac",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "ermaoyun",
+    "clientId": "sing-box-macos",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "ermaoyun",
+    "clientId": "v2raya",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "ermaoyun",
+    "clientId": "sing-box-desktop",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "ermaoyun",
+    "clientId": "openclash",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "ermaoyun",
+    "clientId": "passwall2",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "ermaoyun",
+    "clientId": "nikki",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "ermaoyun",
+    "clientId": "homeproxy",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "roxi",
+    "clientId": "clash-verge-rev",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "roxi",
+    "clientId": "v2rayn",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "roxi",
+    "clientId": "flclash",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "roxi",
+    "clientId": "clash-nyanpasu",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "roxi",
+    "clientId": "hiddify",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "roxi",
+    "clientId": "karing",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "roxi",
+    "clientId": "clash-mi",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "roxi",
+    "clientId": "clash-party",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "roxi",
+    "clientId": "v2rayng",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "roxi",
+    "clientId": "clash-meta-for-android",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "roxi",
+    "clientId": "nekobox-android",
+    "status": "unverified",
+    "note": "[注意：该客户端已于2026-11-21归档] 原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "roxi",
+    "clientId": "sing-box-android",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "roxi",
+    "clientId": "shadowrocket",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "roxi",
+    "clientId": "stash",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "roxi",
+    "clientId": "quantumult-x",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "roxi",
+    "clientId": "surge-ios",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "roxi",
+    "clientId": "sing-box-ios",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "roxi",
+    "clientId": "streisand",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "roxi",
+    "clientId": "potatso",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "roxi",
+    "clientId": "oneclick",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "roxi",
+    "clientId": "surge-mac",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "roxi",
+    "clientId": "sing-box-macos",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "roxi",
+    "clientId": "v2raya",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "roxi",
+    "clientId": "sing-box-desktop",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "roxi",
+    "clientId": "openclash",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "roxi",
+    "clientId": "passwall2",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "roxi",
+    "clientId": "nikki",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "roxi",
+    "clientId": "homeproxy",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "xiaoming-cloud",
+    "clientId": "clash-verge-rev",
+    "status": "vendor_reported",
+    "note": "品牌资料记载提供第三方订阅，需核对协议（如 VLESS/Trojan/SS）与客户端内核版本。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "xiaoming-cloud",
+    "clientId": "v2rayn",
+    "status": "vendor_reported",
+    "note": "品牌资料记载提供第三方订阅，需核对协议（如 VLESS/Trojan/SS）与客户端内核版本。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "xiaoming-cloud",
+    "clientId": "flclash",
+    "status": "vendor_reported",
+    "note": "品牌资料记载提供第三方订阅，需核对协议（如 VLESS/Trojan/SS）与客户端内核版本。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "xiaoming-cloud",
+    "clientId": "clash-nyanpasu",
+    "status": "vendor_reported",
+    "note": "品牌资料记载提供第三方订阅，需核对协议（如 VLESS/Trojan/SS）与客户端内核版本。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "xiaoming-cloud",
+    "clientId": "hiddify",
+    "status": "vendor_reported",
+    "note": "品牌资料记载提供第三方订阅，需核对协议（如 VLESS/Trojan/SS）与客户端内核版本。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "xiaoming-cloud",
+    "clientId": "karing",
+    "status": "vendor_reported",
+    "note": "品牌资料记载提供第三方订阅，需核对协议（如 VLESS/Trojan/SS）与客户端内核版本。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "xiaoming-cloud",
+    "clientId": "clash-mi",
+    "status": "vendor_reported",
+    "note": "品牌资料记载提供第三方订阅，需核对协议（如 VLESS/Trojan/SS）与客户端内核版本。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "xiaoming-cloud",
+    "clientId": "clash-party",
+    "status": "vendor_reported",
+    "note": "品牌资料记载提供第三方订阅，需核对协议（如 VLESS/Trojan/SS）与客户端内核版本。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "xiaoming-cloud",
+    "clientId": "v2rayng",
+    "status": "unverified",
+    "note": "未在品牌原始资料中明确列出，保留未核验状态。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "xiaoming-cloud",
+    "clientId": "clash-meta-for-android",
+    "status": "vendor_reported",
+    "note": "品牌资料记载提供第三方订阅，需核对协议（如 VLESS/Trojan/SS）与客户端内核版本。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "xiaoming-cloud",
+    "clientId": "nekobox-android",
+    "status": "unverified",
+    "note": "[注意：该客户端已于2026-11-21归档] 未在品牌原始资料中明确列出，保留未核验状态。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "xiaoming-cloud",
+    "clientId": "sing-box-android",
+    "status": "unverified",
+    "note": "未在品牌原始资料中明确列出，保留未核验状态。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "xiaoming-cloud",
+    "clientId": "shadowrocket",
+    "status": "vendor_reported",
+    "note": "品牌资料记载提供第三方订阅，需核对协议（如 VLESS/Trojan/SS）与客户端内核版本。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "xiaoming-cloud",
+    "clientId": "stash",
+    "status": "vendor_reported",
+    "note": "品牌资料记载提供第三方订阅，需核对协议（如 VLESS/Trojan/SS）与客户端内核版本。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "xiaoming-cloud",
+    "clientId": "quantumult-x",
+    "status": "unverified",
+    "note": "未在品牌原始资料中明确列出，保留未核验状态。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "xiaoming-cloud",
+    "clientId": "surge-ios",
+    "status": "unverified",
+    "note": "未在品牌原始资料中明确列出，保留未核验状态。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "xiaoming-cloud",
+    "clientId": "sing-box-ios",
+    "status": "unverified",
+    "note": "未在品牌原始资料中明确列出，保留未核验状态。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "xiaoming-cloud",
+    "clientId": "streisand",
+    "status": "unverified",
+    "note": "未在品牌原始资料中明确列出，保留未核验状态。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "xiaoming-cloud",
+    "clientId": "potatso",
+    "status": "vendor_reported",
+    "note": "品牌资料记载提供第三方订阅，需核对协议（如 VLESS/Trojan/SS）与客户端内核版本。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "xiaoming-cloud",
+    "clientId": "oneclick",
+    "status": "unverified",
+    "note": "未在品牌原始资料中明确列出，保留未核验状态。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "xiaoming-cloud",
+    "clientId": "surge-mac",
+    "status": "unverified",
+    "note": "未在品牌原始资料中明确列出，保留未核验状态。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "xiaoming-cloud",
+    "clientId": "sing-box-macos",
+    "status": "unverified",
+    "note": "未在品牌原始资料中明确列出，保留未核验状态。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "xiaoming-cloud",
+    "clientId": "v2raya",
+    "status": "unverified",
+    "note": "未在品牌原始资料中明确列出，保留未核验状态。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "xiaoming-cloud",
+    "clientId": "sing-box-desktop",
+    "status": "unverified",
+    "note": "未在品牌原始资料中明确列出，保留未核验状态。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "xiaoming-cloud",
+    "clientId": "openclash",
+    "status": "vendor_reported",
+    "note": "品牌资料记载提供第三方订阅，需核对协议（如 VLESS/Trojan/SS）与客户端内核版本。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "xiaoming-cloud",
+    "clientId": "passwall2",
+    "status": "unverified",
+    "note": "未在品牌原始资料中明确列出，保留未核验状态。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "xiaoming-cloud",
+    "clientId": "nikki",
+    "status": "vendor_reported",
+    "note": "品牌资料记载提供第三方订阅，需核对协议（如 VLESS/Trojan/SS）与客户端内核版本。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "xiaoming-cloud",
+    "clientId": "homeproxy",
+    "status": "unverified",
+    "note": "未在品牌原始资料中明确列出，保留未核验状态。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "worryfree",
+    "clientId": "clash-verge-rev",
+    "status": "conflict",
+    "note": "原始资料存在冲突：详细正文标注专属客户端登录，旧汇总曾提及第三方订阅，需购买前核实。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "worryfree",
+    "clientId": "v2rayn",
+    "status": "conflict",
+    "note": "原始资料存在冲突：详细正文标注专属客户端登录，旧汇总曾提及第三方订阅，需购买前核实。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "worryfree",
+    "clientId": "flclash",
+    "status": "conflict",
+    "note": "原始资料存在冲突：详细正文标注专属客户端登录，旧汇总曾提及第三方订阅，需购买前核实。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "worryfree",
+    "clientId": "clash-nyanpasu",
+    "status": "conflict",
+    "note": "原始资料存在冲突：详细正文标注专属客户端登录，旧汇总曾提及第三方订阅，需购买前核实。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "worryfree",
+    "clientId": "hiddify",
+    "status": "conflict",
+    "note": "原始资料存在冲突：详细正文标注专属客户端登录，旧汇总曾提及第三方订阅，需购买前核实。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "worryfree",
+    "clientId": "karing",
+    "status": "conflict",
+    "note": "原始资料存在冲突：详细正文标注专属客户端登录，旧汇总曾提及第三方订阅，需购买前核实。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "worryfree",
+    "clientId": "clash-mi",
+    "status": "conflict",
+    "note": "原始资料存在冲突：详细正文标注专属客户端登录，旧汇总曾提及第三方订阅，需购买前核实。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "worryfree",
+    "clientId": "clash-party",
+    "status": "conflict",
+    "note": "原始资料存在冲突：详细正文标注专属客户端登录，旧汇总曾提及第三方订阅，需购买前核实。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "worryfree",
+    "clientId": "v2rayng",
+    "status": "conflict",
+    "note": "原始资料存在冲突：详细正文标注专属客户端登录，旧汇总曾提及第三方订阅，需购买前核实。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "worryfree",
+    "clientId": "clash-meta-for-android",
+    "status": "conflict",
+    "note": "原始资料存在冲突：详细正文标注专属客户端登录，旧汇总曾提及第三方订阅，需购买前核实。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "worryfree",
+    "clientId": "nekobox-android",
+    "status": "conflict",
+    "note": "[注意：该客户端已于2026-11-21归档] 原始资料存在冲突：详细正文标注专属客户端登录，旧汇总曾提及第三方订阅，需购买前核实。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "worryfree",
+    "clientId": "sing-box-android",
+    "status": "conflict",
+    "note": "原始资料存在冲突：详细正文标注专属客户端登录，旧汇总曾提及第三方订阅，需购买前核实。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "worryfree",
+    "clientId": "shadowrocket",
+    "status": "conflict",
+    "note": "原始资料存在冲突：详细正文标注专属客户端登录，旧汇总曾提及第三方订阅，需购买前核实。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "worryfree",
+    "clientId": "stash",
+    "status": "conflict",
+    "note": "原始资料存在冲突：详细正文标注专属客户端登录，旧汇总曾提及第三方订阅，需购买前核实。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "worryfree",
+    "clientId": "quantumult-x",
+    "status": "conflict",
+    "note": "原始资料存在冲突：详细正文标注专属客户端登录，旧汇总曾提及第三方订阅，需购买前核实。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "worryfree",
+    "clientId": "surge-ios",
+    "status": "conflict",
+    "note": "原始资料存在冲突：详细正文标注专属客户端登录，旧汇总曾提及第三方订阅，需购买前核实。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "worryfree",
+    "clientId": "sing-box-ios",
+    "status": "conflict",
+    "note": "原始资料存在冲突：详细正文标注专属客户端登录，旧汇总曾提及第三方订阅，需购买前核实。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "worryfree",
+    "clientId": "streisand",
+    "status": "conflict",
+    "note": "原始资料存在冲突：详细正文标注专属客户端登录，旧汇总曾提及第三方订阅，需购买前核实。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "worryfree",
+    "clientId": "potatso",
+    "status": "conflict",
+    "note": "原始资料存在冲突：详细正文标注专属客户端登录，旧汇总曾提及第三方订阅，需购买前核实。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "worryfree",
+    "clientId": "oneclick",
+    "status": "conflict",
+    "note": "原始资料存在冲突：详细正文标注专属客户端登录，旧汇总曾提及第三方订阅，需购买前核实。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "worryfree",
+    "clientId": "surge-mac",
+    "status": "conflict",
+    "note": "原始资料存在冲突：详细正文标注专属客户端登录，旧汇总曾提及第三方订阅，需购买前核实。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "worryfree",
+    "clientId": "sing-box-macos",
+    "status": "conflict",
+    "note": "原始资料存在冲突：详细正文标注专属客户端登录，旧汇总曾提及第三方订阅，需购买前核实。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "worryfree",
+    "clientId": "v2raya",
+    "status": "conflict",
+    "note": "原始资料存在冲突：详细正文标注专属客户端登录，旧汇总曾提及第三方订阅，需购买前核实。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "worryfree",
+    "clientId": "sing-box-desktop",
+    "status": "conflict",
+    "note": "原始资料存在冲突：详细正文标注专属客户端登录，旧汇总曾提及第三方订阅，需购买前核实。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "worryfree",
+    "clientId": "openclash",
+    "status": "conflict",
+    "note": "原始资料存在冲突：详细正文标注专属客户端登录，旧汇总曾提及第三方订阅，需购买前核实。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "worryfree",
+    "clientId": "passwall2",
+    "status": "conflict",
+    "note": "原始资料存在冲突：详细正文标注专属客户端登录，旧汇总曾提及第三方订阅，需购买前核实。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "worryfree",
+    "clientId": "nikki",
+    "status": "conflict",
+    "note": "原始资料存在冲突：详细正文标注专属客户端登录，旧汇总曾提及第三方订阅，需购买前核实。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "worryfree",
+    "clientId": "homeproxy",
+    "status": "conflict",
+    "note": "原始资料存在冲突：详细正文标注专属客户端登录，旧汇总曾提及第三方订阅，需购买前核实。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "firefly",
+    "clientId": "clash-verge-rev",
+    "status": "conflict",
+    "note": "原始资料存在冲突：详细正文标注专属客户端登录，旧汇总曾提及第三方订阅，需购买前核实。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "firefly",
+    "clientId": "v2rayn",
+    "status": "conflict",
+    "note": "原始资料存在冲突：详细正文标注专属客户端登录，旧汇总曾提及第三方订阅，需购买前核实。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "firefly",
+    "clientId": "flclash",
+    "status": "conflict",
+    "note": "原始资料存在冲突：详细正文标注专属客户端登录，旧汇总曾提及第三方订阅，需购买前核实。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "firefly",
+    "clientId": "clash-nyanpasu",
+    "status": "conflict",
+    "note": "原始资料存在冲突：详细正文标注专属客户端登录，旧汇总曾提及第三方订阅，需购买前核实。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "firefly",
+    "clientId": "hiddify",
+    "status": "conflict",
+    "note": "原始资料存在冲突：详细正文标注专属客户端登录，旧汇总曾提及第三方订阅，需购买前核实。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "firefly",
+    "clientId": "karing",
+    "status": "conflict",
+    "note": "原始资料存在冲突：详细正文标注专属客户端登录，旧汇总曾提及第三方订阅，需购买前核实。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "firefly",
+    "clientId": "clash-mi",
+    "status": "conflict",
+    "note": "原始资料存在冲突：详细正文标注专属客户端登录，旧汇总曾提及第三方订阅，需购买前核实。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "firefly",
+    "clientId": "clash-party",
+    "status": "conflict",
+    "note": "原始资料存在冲突：详细正文标注专属客户端登录，旧汇总曾提及第三方订阅，需购买前核实。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "firefly",
+    "clientId": "v2rayng",
+    "status": "conflict",
+    "note": "原始资料存在冲突：详细正文标注专属客户端登录，旧汇总曾提及第三方订阅，需购买前核实。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "firefly",
+    "clientId": "clash-meta-for-android",
+    "status": "conflict",
+    "note": "原始资料存在冲突：详细正文标注专属客户端登录，旧汇总曾提及第三方订阅，需购买前核实。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "firefly",
+    "clientId": "nekobox-android",
+    "status": "conflict",
+    "note": "[注意：该客户端已于2026-11-21归档] 原始资料存在冲突：详细正文标注专属客户端登录，旧汇总曾提及第三方订阅，需购买前核实。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "firefly",
+    "clientId": "sing-box-android",
+    "status": "conflict",
+    "note": "原始资料存在冲突：详细正文标注专属客户端登录，旧汇总曾提及第三方订阅，需购买前核实。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "firefly",
+    "clientId": "shadowrocket",
+    "status": "conflict",
+    "note": "原始资料存在冲突：详细正文标注专属客户端登录，旧汇总曾提及第三方订阅，需购买前核实。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "firefly",
+    "clientId": "stash",
+    "status": "conflict",
+    "note": "原始资料存在冲突：详细正文标注专属客户端登录，旧汇总曾提及第三方订阅，需购买前核实。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "firefly",
+    "clientId": "quantumult-x",
+    "status": "conflict",
+    "note": "原始资料存在冲突：详细正文标注专属客户端登录，旧汇总曾提及第三方订阅，需购买前核实。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "firefly",
+    "clientId": "surge-ios",
+    "status": "conflict",
+    "note": "原始资料存在冲突：详细正文标注专属客户端登录，旧汇总曾提及第三方订阅，需购买前核实。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "firefly",
+    "clientId": "sing-box-ios",
+    "status": "conflict",
+    "note": "原始资料存在冲突：详细正文标注专属客户端登录，旧汇总曾提及第三方订阅，需购买前核实。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "firefly",
+    "clientId": "streisand",
+    "status": "conflict",
+    "note": "原始资料存在冲突：详细正文标注专属客户端登录，旧汇总曾提及第三方订阅，需购买前核实。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "firefly",
+    "clientId": "potatso",
+    "status": "conflict",
+    "note": "原始资料存在冲突：详细正文标注专属客户端登录，旧汇总曾提及第三方订阅，需购买前核实。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "firefly",
+    "clientId": "oneclick",
+    "status": "conflict",
+    "note": "原始资料存在冲突：详细正文标注专属客户端登录，旧汇总曾提及第三方订阅，需购买前核实。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "firefly",
+    "clientId": "surge-mac",
+    "status": "conflict",
+    "note": "原始资料存在冲突：详细正文标注专属客户端登录，旧汇总曾提及第三方订阅，需购买前核实。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "firefly",
+    "clientId": "sing-box-macos",
+    "status": "conflict",
+    "note": "原始资料存在冲突：详细正文标注专属客户端登录，旧汇总曾提及第三方订阅，需购买前核实。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "firefly",
+    "clientId": "v2raya",
+    "status": "conflict",
+    "note": "原始资料存在冲突：详细正文标注专属客户端登录，旧汇总曾提及第三方订阅，需购买前核实。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "firefly",
+    "clientId": "sing-box-desktop",
+    "status": "conflict",
+    "note": "原始资料存在冲突：详细正文标注专属客户端登录，旧汇总曾提及第三方订阅，需购买前核实。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "firefly",
+    "clientId": "openclash",
+    "status": "conflict",
+    "note": "原始资料存在冲突：详细正文标注专属客户端登录，旧汇总曾提及第三方订阅，需购买前核实。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "firefly",
+    "clientId": "passwall2",
+    "status": "conflict",
+    "note": "原始资料存在冲突：详细正文标注专属客户端登录，旧汇总曾提及第三方订阅，需购买前核实。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "firefly",
+    "clientId": "nikki",
+    "status": "conflict",
+    "note": "原始资料存在冲突：详细正文标注专属客户端登录，旧汇总曾提及第三方订阅，需购买前核实。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "firefly",
+    "clientId": "homeproxy",
+    "status": "conflict",
+    "note": "原始资料存在冲突：详细正文标注专属客户端登录，旧汇总曾提及第三方订阅，需购买前核实。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yuzoucloud",
+    "clientId": "clash-verge-rev",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yuzoucloud",
+    "clientId": "v2rayn",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yuzoucloud",
+    "clientId": "flclash",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yuzoucloud",
+    "clientId": "clash-nyanpasu",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yuzoucloud",
+    "clientId": "hiddify",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yuzoucloud",
+    "clientId": "karing",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yuzoucloud",
+    "clientId": "clash-mi",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yuzoucloud",
+    "clientId": "clash-party",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yuzoucloud",
+    "clientId": "v2rayng",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yuzoucloud",
+    "clientId": "clash-meta-for-android",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yuzoucloud",
+    "clientId": "nekobox-android",
+    "status": "unverified",
+    "note": "[注意：该客户端已于2026-11-21归档] 原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yuzoucloud",
+    "clientId": "sing-box-android",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yuzoucloud",
+    "clientId": "shadowrocket",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yuzoucloud",
+    "clientId": "stash",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yuzoucloud",
+    "clientId": "quantumult-x",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yuzoucloud",
+    "clientId": "surge-ios",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yuzoucloud",
+    "clientId": "sing-box-ios",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yuzoucloud",
+    "clientId": "streisand",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yuzoucloud",
+    "clientId": "potatso",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yuzoucloud",
+    "clientId": "oneclick",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yuzoucloud",
+    "clientId": "surge-mac",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yuzoucloud",
+    "clientId": "sing-box-macos",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yuzoucloud",
+    "clientId": "v2raya",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yuzoucloud",
+    "clientId": "sing-box-desktop",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yuzoucloud",
+    "clientId": "openclash",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yuzoucloud",
+    "clientId": "passwall2",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yuzoucloud",
+    "clientId": "nikki",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yuzoucloud",
+    "clientId": "homeproxy",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "civetnet",
+    "clientId": "clash-verge-rev",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "civetnet",
+    "clientId": "v2rayn",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "civetnet",
+    "clientId": "flclash",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "civetnet",
+    "clientId": "clash-nyanpasu",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "civetnet",
+    "clientId": "hiddify",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "civetnet",
+    "clientId": "karing",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "civetnet",
+    "clientId": "clash-mi",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "civetnet",
+    "clientId": "clash-party",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "civetnet",
+    "clientId": "v2rayng",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "civetnet",
+    "clientId": "clash-meta-for-android",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "civetnet",
+    "clientId": "nekobox-android",
+    "status": "not_supported",
+    "note": "[注意：该客户端已于2026-11-21归档] 品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "civetnet",
+    "clientId": "sing-box-android",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "civetnet",
+    "clientId": "shadowrocket",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "civetnet",
+    "clientId": "stash",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "civetnet",
+    "clientId": "quantumult-x",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "civetnet",
+    "clientId": "surge-ios",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "civetnet",
+    "clientId": "sing-box-ios",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "civetnet",
+    "clientId": "streisand",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "civetnet",
+    "clientId": "potatso",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "civetnet",
+    "clientId": "oneclick",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "civetnet",
+    "clientId": "surge-mac",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "civetnet",
+    "clientId": "sing-box-macos",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "civetnet",
+    "clientId": "v2raya",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "civetnet",
+    "clientId": "sing-box-desktop",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "civetnet",
+    "clientId": "openclash",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "civetnet",
+    "clientId": "passwall2",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "civetnet",
+    "clientId": "nikki",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "civetnet",
+    "clientId": "homeproxy",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yifanyun",
+    "clientId": "clash-verge-rev",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yifanyun",
+    "clientId": "v2rayn",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yifanyun",
+    "clientId": "flclash",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yifanyun",
+    "clientId": "clash-nyanpasu",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yifanyun",
+    "clientId": "hiddify",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yifanyun",
+    "clientId": "karing",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yifanyun",
+    "clientId": "clash-mi",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yifanyun",
+    "clientId": "clash-party",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yifanyun",
+    "clientId": "v2rayng",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yifanyun",
+    "clientId": "clash-meta-for-android",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yifanyun",
+    "clientId": "nekobox-android",
+    "status": "unverified",
+    "note": "[注意：该客户端已于2026-11-21归档] 原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yifanyun",
+    "clientId": "sing-box-android",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yifanyun",
+    "clientId": "shadowrocket",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yifanyun",
+    "clientId": "stash",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yifanyun",
+    "clientId": "quantumult-x",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yifanyun",
+    "clientId": "surge-ios",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yifanyun",
+    "clientId": "sing-box-ios",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yifanyun",
+    "clientId": "streisand",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yifanyun",
+    "clientId": "potatso",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yifanyun",
+    "clientId": "oneclick",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yifanyun",
+    "clientId": "surge-mac",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yifanyun",
+    "clientId": "sing-box-macos",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yifanyun",
+    "clientId": "v2raya",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yifanyun",
+    "clientId": "sing-box-desktop",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yifanyun",
+    "clientId": "openclash",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yifanyun",
+    "clientId": "passwall2",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yifanyun",
+    "clientId": "nikki",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yifanyun",
+    "clientId": "homeproxy",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "sogoyun",
+    "clientId": "clash-verge-rev",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "sogoyun",
+    "clientId": "v2rayn",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "sogoyun",
+    "clientId": "flclash",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "sogoyun",
+    "clientId": "clash-nyanpasu",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "sogoyun",
+    "clientId": "hiddify",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "sogoyun",
+    "clientId": "karing",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "sogoyun",
+    "clientId": "clash-mi",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "sogoyun",
+    "clientId": "clash-party",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "sogoyun",
+    "clientId": "v2rayng",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "sogoyun",
+    "clientId": "clash-meta-for-android",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "sogoyun",
+    "clientId": "nekobox-android",
+    "status": "not_supported",
+    "note": "[注意：该客户端已于2026-11-21归档] 品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "sogoyun",
+    "clientId": "sing-box-android",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "sogoyun",
+    "clientId": "shadowrocket",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "sogoyun",
+    "clientId": "stash",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "sogoyun",
+    "clientId": "quantumult-x",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "sogoyun",
+    "clientId": "surge-ios",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "sogoyun",
+    "clientId": "sing-box-ios",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "sogoyun",
+    "clientId": "streisand",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "sogoyun",
+    "clientId": "potatso",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "sogoyun",
+    "clientId": "oneclick",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "sogoyun",
+    "clientId": "surge-mac",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "sogoyun",
+    "clientId": "sing-box-macos",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "sogoyun",
+    "clientId": "v2raya",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "sogoyun",
+    "clientId": "sing-box-desktop",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "sogoyun",
+    "clientId": "openclash",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "sogoyun",
+    "clientId": "passwall2",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "sogoyun",
+    "clientId": "nikki",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "sogoyun",
+    "clientId": "homeproxy",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "kexinyun",
+    "clientId": "clash-verge-rev",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "kexinyun",
+    "clientId": "v2rayn",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "kexinyun",
+    "clientId": "flclash",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "kexinyun",
+    "clientId": "clash-nyanpasu",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "kexinyun",
+    "clientId": "hiddify",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "kexinyun",
+    "clientId": "karing",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "kexinyun",
+    "clientId": "clash-mi",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "kexinyun",
+    "clientId": "clash-party",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "kexinyun",
+    "clientId": "v2rayng",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "kexinyun",
+    "clientId": "clash-meta-for-android",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "kexinyun",
+    "clientId": "nekobox-android",
+    "status": "unverified",
+    "note": "[注意：该客户端已于2026-11-21归档] 原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "kexinyun",
+    "clientId": "sing-box-android",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "kexinyun",
+    "clientId": "shadowrocket",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "kexinyun",
+    "clientId": "stash",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "kexinyun",
+    "clientId": "quantumult-x",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "kexinyun",
+    "clientId": "surge-ios",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "kexinyun",
+    "clientId": "sing-box-ios",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "kexinyun",
+    "clientId": "streisand",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "kexinyun",
+    "clientId": "potatso",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "kexinyun",
+    "clientId": "oneclick",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "kexinyun",
+    "clientId": "surge-mac",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "kexinyun",
+    "clientId": "sing-box-macos",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "kexinyun",
+    "clientId": "v2raya",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "kexinyun",
+    "clientId": "sing-box-desktop",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "kexinyun",
+    "clientId": "openclash",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "kexinyun",
+    "clientId": "passwall2",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "kexinyun",
+    "clientId": "nikki",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "kexinyun",
+    "clientId": "homeproxy",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "flashleap",
+    "clientId": "clash-verge-rev",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "flashleap",
+    "clientId": "v2rayn",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "flashleap",
+    "clientId": "flclash",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "flashleap",
+    "clientId": "clash-nyanpasu",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "flashleap",
+    "clientId": "hiddify",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "flashleap",
+    "clientId": "karing",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "flashleap",
+    "clientId": "clash-mi",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "flashleap",
+    "clientId": "clash-party",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "flashleap",
+    "clientId": "v2rayng",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "flashleap",
+    "clientId": "clash-meta-for-android",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "flashleap",
+    "clientId": "nekobox-android",
+    "status": "not_supported",
+    "note": "[注意：该客户端已于2026-11-21归档] 品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "flashleap",
+    "clientId": "sing-box-android",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "flashleap",
+    "clientId": "shadowrocket",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "flashleap",
+    "clientId": "stash",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "flashleap",
+    "clientId": "quantumult-x",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "flashleap",
+    "clientId": "surge-ios",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "flashleap",
+    "clientId": "sing-box-ios",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "flashleap",
+    "clientId": "streisand",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "flashleap",
+    "clientId": "potatso",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "flashleap",
+    "clientId": "oneclick",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "flashleap",
+    "clientId": "surge-mac",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "flashleap",
+    "clientId": "sing-box-macos",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "flashleap",
+    "clientId": "v2raya",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "flashleap",
+    "clientId": "sing-box-desktop",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "flashleap",
+    "clientId": "openclash",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "flashleap",
+    "clientId": "passwall2",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "flashleap",
+    "clientId": "nikki",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "flashleap",
+    "clientId": "homeproxy",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "globalcloud",
+    "clientId": "clash-verge-rev",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "globalcloud",
+    "clientId": "v2rayn",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "globalcloud",
+    "clientId": "flclash",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "globalcloud",
+    "clientId": "clash-nyanpasu",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "globalcloud",
+    "clientId": "hiddify",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "globalcloud",
+    "clientId": "karing",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "globalcloud",
+    "clientId": "clash-mi",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "globalcloud",
+    "clientId": "clash-party",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "globalcloud",
+    "clientId": "v2rayng",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "globalcloud",
+    "clientId": "clash-meta-for-android",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "globalcloud",
+    "clientId": "nekobox-android",
+    "status": "not_supported",
+    "note": "[注意：该客户端已于2026-11-21归档] 品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "globalcloud",
+    "clientId": "sing-box-android",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "globalcloud",
+    "clientId": "shadowrocket",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "globalcloud",
+    "clientId": "stash",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "globalcloud",
+    "clientId": "quantumult-x",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "globalcloud",
+    "clientId": "surge-ios",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "globalcloud",
+    "clientId": "sing-box-ios",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "globalcloud",
+    "clientId": "streisand",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "globalcloud",
+    "clientId": "potatso",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "globalcloud",
+    "clientId": "oneclick",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "globalcloud",
+    "clientId": "surge-mac",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "globalcloud",
+    "clientId": "sing-box-macos",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "globalcloud",
+    "clientId": "v2raya",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "globalcloud",
+    "clientId": "sing-box-desktop",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "globalcloud",
+    "clientId": "openclash",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "globalcloud",
+    "clientId": "passwall2",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "globalcloud",
+    "clientId": "nikki",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "globalcloud",
+    "clientId": "homeproxy",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "shandianshu",
+    "clientId": "clash-verge-rev",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "shandianshu",
+    "clientId": "v2rayn",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "shandianshu",
+    "clientId": "flclash",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "shandianshu",
+    "clientId": "clash-nyanpasu",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "shandianshu",
+    "clientId": "hiddify",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "shandianshu",
+    "clientId": "karing",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "shandianshu",
+    "clientId": "clash-mi",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "shandianshu",
+    "clientId": "clash-party",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "shandianshu",
+    "clientId": "v2rayng",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "shandianshu",
+    "clientId": "clash-meta-for-android",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "shandianshu",
+    "clientId": "nekobox-android",
+    "status": "unverified",
+    "note": "[注意：该客户端已于2026-11-21归档] 品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "shandianshu",
+    "clientId": "sing-box-android",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "shandianshu",
+    "clientId": "shadowrocket",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "shandianshu",
+    "clientId": "stash",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "shandianshu",
+    "clientId": "quantumult-x",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "shandianshu",
+    "clientId": "surge-ios",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "shandianshu",
+    "clientId": "sing-box-ios",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "shandianshu",
+    "clientId": "streisand",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "shandianshu",
+    "clientId": "potatso",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "shandianshu",
+    "clientId": "oneclick",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "shandianshu",
+    "clientId": "surge-mac",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "shandianshu",
+    "clientId": "sing-box-macos",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "shandianshu",
+    "clientId": "v2raya",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "shandianshu",
+    "clientId": "sing-box-desktop",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "shandianshu",
+    "clientId": "openclash",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "shandianshu",
+    "clientId": "passwall2",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "shandianshu",
+    "clientId": "nikki",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "shandianshu",
+    "clientId": "homeproxy",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yunjiexian",
+    "clientId": "clash-verge-rev",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yunjiexian",
+    "clientId": "v2rayn",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yunjiexian",
+    "clientId": "flclash",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yunjiexian",
+    "clientId": "clash-nyanpasu",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yunjiexian",
+    "clientId": "hiddify",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yunjiexian",
+    "clientId": "karing",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yunjiexian",
+    "clientId": "clash-mi",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yunjiexian",
+    "clientId": "clash-party",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yunjiexian",
+    "clientId": "v2rayng",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yunjiexian",
+    "clientId": "clash-meta-for-android",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yunjiexian",
+    "clientId": "nekobox-android",
+    "status": "unverified",
+    "note": "[注意：该客户端已于2026-11-21归档] 品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yunjiexian",
+    "clientId": "sing-box-android",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yunjiexian",
+    "clientId": "shadowrocket",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yunjiexian",
+    "clientId": "stash",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yunjiexian",
+    "clientId": "quantumult-x",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yunjiexian",
+    "clientId": "surge-ios",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yunjiexian",
+    "clientId": "sing-box-ios",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yunjiexian",
+    "clientId": "streisand",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yunjiexian",
+    "clientId": "potatso",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yunjiexian",
+    "clientId": "oneclick",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yunjiexian",
+    "clientId": "surge-mac",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yunjiexian",
+    "clientId": "sing-box-macos",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yunjiexian",
+    "clientId": "v2raya",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yunjiexian",
+    "clientId": "sing-box-desktop",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yunjiexian",
+    "clientId": "openclash",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yunjiexian",
+    "clientId": "passwall2",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yunjiexian",
+    "clientId": "nikki",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "yunjiexian",
+    "clientId": "homeproxy",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "liulianyun",
+    "clientId": "clash-verge-rev",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "liulianyun",
+    "clientId": "v2rayn",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "liulianyun",
+    "clientId": "flclash",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "liulianyun",
+    "clientId": "clash-nyanpasu",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "liulianyun",
+    "clientId": "hiddify",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "liulianyun",
+    "clientId": "karing",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "liulianyun",
+    "clientId": "clash-mi",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "liulianyun",
+    "clientId": "clash-party",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "liulianyun",
+    "clientId": "v2rayng",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "liulianyun",
+    "clientId": "clash-meta-for-android",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "liulianyun",
+    "clientId": "nekobox-android",
+    "status": "unverified",
+    "note": "[注意：该客户端已于2026-11-21归档] 品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "liulianyun",
+    "clientId": "sing-box-android",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "liulianyun",
+    "clientId": "shadowrocket",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "liulianyun",
+    "clientId": "stash",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "liulianyun",
+    "clientId": "quantumult-x",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "liulianyun",
+    "clientId": "surge-ios",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "liulianyun",
+    "clientId": "sing-box-ios",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "liulianyun",
+    "clientId": "streisand",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "liulianyun",
+    "clientId": "potatso",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "liulianyun",
+    "clientId": "oneclick",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "liulianyun",
+    "clientId": "surge-mac",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "liulianyun",
+    "clientId": "sing-box-macos",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "liulianyun",
+    "clientId": "v2raya",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "liulianyun",
+    "clientId": "sing-box-desktop",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "liulianyun",
+    "clientId": "openclash",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "liulianyun",
+    "clientId": "passwall2",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "liulianyun",
+    "clientId": "nikki",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "liulianyun",
+    "clientId": "homeproxy",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "shenxing",
+    "clientId": "clash-verge-rev",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "shenxing",
+    "clientId": "v2rayn",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "shenxing",
+    "clientId": "flclash",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "shenxing",
+    "clientId": "clash-nyanpasu",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "shenxing",
+    "clientId": "hiddify",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "shenxing",
+    "clientId": "karing",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "shenxing",
+    "clientId": "clash-mi",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "shenxing",
+    "clientId": "clash-party",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "shenxing",
+    "clientId": "v2rayng",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "shenxing",
+    "clientId": "clash-meta-for-android",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "shenxing",
+    "clientId": "nekobox-android",
+    "status": "unverified",
+    "note": "[注意：该客户端已于2026-11-21归档] 品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "shenxing",
+    "clientId": "sing-box-android",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "shenxing",
+    "clientId": "shadowrocket",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "shenxing",
+    "clientId": "stash",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "shenxing",
+    "clientId": "quantumult-x",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "shenxing",
+    "clientId": "surge-ios",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "shenxing",
+    "clientId": "sing-box-ios",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "shenxing",
+    "clientId": "streisand",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "shenxing",
+    "clientId": "potatso",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "shenxing",
+    "clientId": "oneclick",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "shenxing",
+    "clientId": "surge-mac",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "shenxing",
+    "clientId": "sing-box-macos",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "shenxing",
+    "clientId": "v2raya",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "shenxing",
+    "clientId": "sing-box-desktop",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "shenxing",
+    "clientId": "openclash",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "shenxing",
+    "clientId": "passwall2",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "shenxing",
+    "clientId": "nikki",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "shenxing",
+    "clientId": "homeproxy",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "huanqiuti",
+    "clientId": "clash-verge-rev",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "huanqiuti",
+    "clientId": "v2rayn",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "huanqiuti",
+    "clientId": "flclash",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "huanqiuti",
+    "clientId": "clash-nyanpasu",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "huanqiuti",
+    "clientId": "hiddify",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "huanqiuti",
+    "clientId": "karing",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "huanqiuti",
+    "clientId": "clash-mi",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "huanqiuti",
+    "clientId": "clash-party",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "huanqiuti",
+    "clientId": "v2rayng",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "huanqiuti",
+    "clientId": "clash-meta-for-android",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "huanqiuti",
+    "clientId": "nekobox-android",
+    "status": "unverified",
+    "note": "[注意：该客户端已于2026-11-21归档] 品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "huanqiuti",
+    "clientId": "sing-box-android",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "huanqiuti",
+    "clientId": "shadowrocket",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "huanqiuti",
+    "clientId": "stash",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "huanqiuti",
+    "clientId": "quantumult-x",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "huanqiuti",
+    "clientId": "surge-ios",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "huanqiuti",
+    "clientId": "sing-box-ios",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "huanqiuti",
+    "clientId": "streisand",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "huanqiuti",
+    "clientId": "potatso",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "huanqiuti",
+    "clientId": "oneclick",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "huanqiuti",
+    "clientId": "surge-mac",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "huanqiuti",
+    "clientId": "sing-box-macos",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "huanqiuti",
+    "clientId": "v2raya",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "huanqiuti",
+    "clientId": "sing-box-desktop",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "huanqiuti",
+    "clientId": "openclash",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "huanqiuti",
+    "clientId": "passwall2",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "huanqiuti",
+    "clientId": "nikki",
+    "status": "vendor_reported",
+    "note": "品牌资料记载支持第三方订阅，实际可用字段与套餐权限仍须以导入配置为准。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "huanqiuti",
+    "clientId": "homeproxy",
+    "status": "unverified",
+    "note": "品牌资料主要列举 Clash/Shadowrocket，其他格式客户端尚未独立核验。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "tiziyun",
+    "clientId": "clash-verge-rev",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "tiziyun",
+    "clientId": "v2rayn",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "tiziyun",
+    "clientId": "flclash",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "tiziyun",
+    "clientId": "clash-nyanpasu",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "tiziyun",
+    "clientId": "hiddify",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "tiziyun",
+    "clientId": "karing",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "tiziyun",
+    "clientId": "clash-mi",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "tiziyun",
+    "clientId": "clash-party",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "tiziyun",
+    "clientId": "v2rayng",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "tiziyun",
+    "clientId": "clash-meta-for-android",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "tiziyun",
+    "clientId": "nekobox-android",
+    "status": "not_supported",
+    "note": "[注意：该客户端已于2026-11-21归档] 品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "tiziyun",
+    "clientId": "sing-box-android",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "tiziyun",
+    "clientId": "shadowrocket",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "tiziyun",
+    "clientId": "stash",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "tiziyun",
+    "clientId": "quantumult-x",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "tiziyun",
+    "clientId": "surge-ios",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "tiziyun",
+    "clientId": "sing-box-ios",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "tiziyun",
+    "clientId": "streisand",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "tiziyun",
+    "clientId": "potatso",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "tiziyun",
+    "clientId": "oneclick",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "tiziyun",
+    "clientId": "surge-mac",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "tiziyun",
+    "clientId": "sing-box-macos",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "tiziyun",
+    "clientId": "v2raya",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "tiziyun",
+    "clientId": "sing-box-desktop",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "tiziyun",
+    "clientId": "openclash",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "tiziyun",
+    "clientId": "passwall2",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "tiziyun",
+    "clientId": "nikki",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "tiziyun",
+    "clientId": "homeproxy",
+    "status": "not_supported",
+    "note": "品牌资料标注使用专属客户端登录，不提供通用第三方订阅链接。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "lingdongcloud",
+    "clientId": "clash-verge-rev",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "lingdongcloud",
+    "clientId": "v2rayn",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "lingdongcloud",
+    "clientId": "flclash",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "lingdongcloud",
+    "clientId": "clash-nyanpasu",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "lingdongcloud",
+    "clientId": "hiddify",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "lingdongcloud",
+    "clientId": "karing",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "lingdongcloud",
+    "clientId": "clash-mi",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "lingdongcloud",
+    "clientId": "clash-party",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "lingdongcloud",
+    "clientId": "v2rayng",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "lingdongcloud",
+    "clientId": "clash-meta-for-android",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "lingdongcloud",
+    "clientId": "nekobox-android",
+    "status": "unverified",
+    "note": "[注意：该客户端已于2026-11-21归档] 原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "lingdongcloud",
+    "clientId": "sing-box-android",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "lingdongcloud",
+    "clientId": "shadowrocket",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "lingdongcloud",
+    "clientId": "stash",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "lingdongcloud",
+    "clientId": "quantumult-x",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "lingdongcloud",
+    "clientId": "surge-ios",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "lingdongcloud",
+    "clientId": "sing-box-ios",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "lingdongcloud",
+    "clientId": "streisand",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "lingdongcloud",
+    "clientId": "potatso",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "lingdongcloud",
+    "clientId": "oneclick",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "lingdongcloud",
+    "clientId": "surge-mac",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "lingdongcloud",
+    "clientId": "sing-box-macos",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "lingdongcloud",
+    "clientId": "v2raya",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "lingdongcloud",
+    "clientId": "sing-box-desktop",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "lingdongcloud",
+    "clientId": "openclash",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "lingdongcloud",
+    "clientId": "passwall2",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "lingdongcloud",
+    "clientId": "nikki",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "lingdongcloud",
+    "clientId": "homeproxy",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "wavenet",
+    "clientId": "clash-verge-rev",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "wavenet",
+    "clientId": "v2rayn",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "wavenet",
+    "clientId": "flclash",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "wavenet",
+    "clientId": "clash-nyanpasu",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "wavenet",
+    "clientId": "hiddify",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "wavenet",
+    "clientId": "karing",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "wavenet",
+    "clientId": "clash-mi",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "wavenet",
+    "clientId": "clash-party",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "wavenet",
+    "clientId": "v2rayng",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "wavenet",
+    "clientId": "clash-meta-for-android",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "wavenet",
+    "clientId": "nekobox-android",
+    "status": "unverified",
+    "note": "[注意：该客户端已于2026-11-21归档] 原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "wavenet",
+    "clientId": "sing-box-android",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "wavenet",
+    "clientId": "shadowrocket",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "wavenet",
+    "clientId": "stash",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "wavenet",
+    "clientId": "quantumult-x",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "wavenet",
+    "clientId": "surge-ios",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "wavenet",
+    "clientId": "sing-box-ios",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "wavenet",
+    "clientId": "streisand",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "wavenet",
+    "clientId": "potatso",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "wavenet",
+    "clientId": "oneclick",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "wavenet",
+    "clientId": "surge-mac",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "wavenet",
+    "clientId": "sing-box-macos",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "wavenet",
+    "clientId": "v2raya",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "wavenet",
+    "clientId": "sing-box-desktop",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "wavenet",
+    "clientId": "openclash",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "wavenet",
+    "clientId": "passwall2",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "wavenet",
+    "clientId": "nikki",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "wavenet",
+    "clientId": "homeproxy",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "edgenova",
+    "clientId": "clash-verge-rev",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "edgenova",
+    "clientId": "v2rayn",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "edgenova",
+    "clientId": "flclash",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "edgenova",
+    "clientId": "clash-nyanpasu",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "edgenova",
+    "clientId": "hiddify",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "edgenova",
+    "clientId": "karing",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "edgenova",
+    "clientId": "clash-mi",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "edgenova",
+    "clientId": "clash-party",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "edgenova",
+    "clientId": "v2rayng",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "edgenova",
+    "clientId": "clash-meta-for-android",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "edgenova",
+    "clientId": "nekobox-android",
+    "status": "unverified",
+    "note": "[注意：该客户端已于2026-11-21归档] 原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "edgenova",
+    "clientId": "sing-box-android",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "edgenova",
+    "clientId": "shadowrocket",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "edgenova",
+    "clientId": "stash",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "edgenova",
+    "clientId": "quantumult-x",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "edgenova",
+    "clientId": "surge-ios",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "edgenova",
+    "clientId": "sing-box-ios",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "edgenova",
+    "clientId": "streisand",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "edgenova",
+    "clientId": "potatso",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "edgenova",
+    "clientId": "oneclick",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "edgenova",
+    "clientId": "surge-mac",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "edgenova",
+    "clientId": "sing-box-macos",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "edgenova",
+    "clientId": "v2raya",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "edgenova",
+    "clientId": "sing-box-desktop",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "edgenova",
+    "clientId": "openclash",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "edgenova",
+    "clientId": "passwall2",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "edgenova",
+    "clientId": "nikki",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "brandId": "edgenova",
+    "clientId": "homeproxy",
+    "status": "unverified",
+    "note": "原始资料未提供客户端与订阅格式信息（未知不等于不支持）。",
+    "verifiedAt": "2026-12-16"
+  }
+]

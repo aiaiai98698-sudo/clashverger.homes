@@ -1,0 +1,1922 @@
+{
+  "schemaVersion": "1.0",
+  "generatedAt": "2026-12-16",
+  "counts": {
+    "brands": 34,
+    "plans": 231,
+    "clients": 28,
+    "aiTools": 45,
+    "freeResources": 48,
+    "shortDramaTools": 40,
+    "shortDramaCrossDeduplicated": 19,
+    "evidenceAssets": 23,
+    "relationships": 381
+  },
+  "relationships": [
+    {
+      "from": "clash-verge-rev",
+      "relation": "uses_core",
+      "to": "Mihomo"
+    },
+    {
+      "from": "clash-verge-rev",
+      "relation": "supports_format",
+      "to": "Clash YAML"
+    },
+    {
+      "from": "clash-verge-rev",
+      "relation": "runs_on",
+      "to": "windows"
+    },
+    {
+      "from": "clash-verge-rev",
+      "relation": "runs_on",
+      "to": "macos"
+    },
+    {
+      "from": "clash-verge-rev",
+      "relation": "runs_on",
+      "to": "linux"
+    },
+    {
+      "from": "v2rayn",
+      "relation": "uses_core",
+      "to": "Xray-core"
+    },
+    {
+      "from": "v2rayn",
+      "relation": "uses_core",
+      "to": "sing-box"
+    },
+    {
+      "from": "v2rayn",
+      "relation": "uses_core",
+      "to": "Mihomo (可选)"
+    },
+    {
+      "from": "v2rayn",
+      "relation": "supports_format",
+      "to": "URI/Base64"
+    },
+    {
+      "from": "v2rayn",
+      "relation": "supports_format",
+      "to": "sing-box JSON"
+    },
+    {
+      "from": "v2rayn",
+      "relation": "supports_format",
+      "to": "Xray JSON"
+    },
+    {
+      "from": "v2rayn",
+      "relation": "runs_on",
+      "to": "windows"
+    },
+    {
+      "from": "v2rayn",
+      "relation": "runs_on",
+      "to": "macos"
+    },
+    {
+      "from": "v2rayn",
+      "relation": "runs_on",
+      "to": "linux"
+    },
+    {
+      "from": "flclash",
+      "relation": "uses_core",
+      "to": "Mihomo (ClashMeta)"
+    },
+    {
+      "from": "flclash",
+      "relation": "supports_format",
+      "to": "Clash YAML"
+    },
+    {
+      "from": "flclash",
+      "relation": "runs_on",
+      "to": "windows"
+    },
+    {
+      "from": "flclash",
+      "relation": "runs_on",
+      "to": "macos"
+    },
+    {
+      "from": "flclash",
+      "relation": "runs_on",
+      "to": "android"
+    },
+    {
+      "from": "flclash",
+      "relation": "runs_on",
+      "to": "linux"
+    },
+    {
+      "from": "clash-nyanpasu",
+      "relation": "uses_core",
+      "to": "Mihomo"
+    },
+    {
+      "from": "clash-nyanpasu",
+      "relation": "uses_core",
+      "to": "Clash-rs (多内核)"
+    },
+    {
+      "from": "clash-nyanpasu",
+      "relation": "supports_format",
+      "to": "Clash YAML"
+    },
+    {
+      "from": "clash-nyanpasu",
+      "relation": "runs_on",
+      "to": "windows"
+    },
+    {
+      "from": "clash-nyanpasu",
+      "relation": "runs_on",
+      "to": "macos"
+    },
+    {
+      "from": "clash-nyanpasu",
+      "relation": "runs_on",
+      "to": "linux"
+    },
+    {
+      "from": "hiddify",
+      "relation": "uses_core",
+      "to": "sing-box"
+    },
+    {
+      "from": "hiddify",
+      "relation": "uses_core",
+      "to": "Xray"
+    },
+    {
+      "from": "hiddify",
+      "relation": "supports_format",
+      "to": "sing-box JSON"
+    },
+    {
+      "from": "hiddify",
+      "relation": "supports_format",
+      "to": "Clash YAML"
+    },
+    {
+      "from": "hiddify",
+      "relation": "supports_format",
+      "to": "URI/Base64"
+    },
+    {
+      "from": "hiddify",
+      "relation": "runs_on",
+      "to": "windows"
+    },
+    {
+      "from": "hiddify",
+      "relation": "runs_on",
+      "to": "macos"
+    },
+    {
+      "from": "hiddify",
+      "relation": "runs_on",
+      "to": "android"
+    },
+    {
+      "from": "hiddify",
+      "relation": "runs_on",
+      "to": "ios"
+    },
+    {
+      "from": "hiddify",
+      "relation": "runs_on",
+      "to": "linux"
+    },
+    {
+      "from": "karing",
+      "relation": "uses_core",
+      "to": "sing-box"
+    },
+    {
+      "from": "karing",
+      "relation": "supports_format",
+      "to": "sing-box JSON"
+    },
+    {
+      "from": "karing",
+      "relation": "supports_format",
+      "to": "Clash 规则/YAML"
+    },
+    {
+      "from": "karing",
+      "relation": "supports_format",
+      "to": "URI/Base64"
+    },
+    {
+      "from": "karing",
+      "relation": "runs_on",
+      "to": "windows"
+    },
+    {
+      "from": "karing",
+      "relation": "runs_on",
+      "to": "macos"
+    },
+    {
+      "from": "karing",
+      "relation": "runs_on",
+      "to": "android"
+    },
+    {
+      "from": "karing",
+      "relation": "runs_on",
+      "to": "ios"
+    },
+    {
+      "from": "karing",
+      "relation": "runs_on",
+      "to": "linux"
+    },
+    {
+      "from": "clash-mi",
+      "relation": "uses_core",
+      "to": "Mihomo"
+    },
+    {
+      "from": "clash-mi",
+      "relation": "supports_format",
+      "to": "Clash YAML"
+    },
+    {
+      "from": "clash-mi",
+      "relation": "runs_on",
+      "to": "windows"
+    },
+    {
+      "from": "clash-mi",
+      "relation": "runs_on",
+      "to": "macos"
+    },
+    {
+      "from": "clash-mi",
+      "relation": "runs_on",
+      "to": "android"
+    },
+    {
+      "from": "clash-mi",
+      "relation": "runs_on",
+      "to": "ios"
+    },
+    {
+      "from": "clash-mi",
+      "relation": "runs_on",
+      "to": "linux"
+    },
+    {
+      "from": "clash-party",
+      "relation": "uses_core",
+      "to": "Mihomo"
+    },
+    {
+      "from": "clash-party",
+      "relation": "supports_format",
+      "to": "Clash YAML"
+    },
+    {
+      "from": "clash-party",
+      "relation": "runs_on",
+      "to": "windows"
+    },
+    {
+      "from": "clash-party",
+      "relation": "runs_on",
+      "to": "macos"
+    },
+    {
+      "from": "clash-party",
+      "relation": "runs_on",
+      "to": "linux"
+    },
+    {
+      "from": "v2rayng",
+      "relation": "uses_core",
+      "to": "Xray-core"
+    },
+    {
+      "from": "v2rayng",
+      "relation": "uses_core",
+      "to": "v2fly-core"
+    },
+    {
+      "from": "v2rayng",
+      "relation": "supports_format",
+      "to": "URI/Base64"
+    },
+    {
+      "from": "v2rayng",
+      "relation": "supports_format",
+      "to": "Xray JSON"
+    },
+    {
+      "from": "v2rayng",
+      "relation": "runs_on",
+      "to": "android"
+    },
+    {
+      "from": "clash-meta-for-android",
+      "relation": "uses_core",
+      "to": "Mihomo (Clash.Meta)"
+    },
+    {
+      "from": "clash-meta-for-android",
+      "relation": "supports_format",
+      "to": "Clash YAML"
+    },
+    {
+      "from": "clash-meta-for-android",
+      "relation": "runs_on",
+      "to": "android"
+    },
+    {
+      "from": "nekobox-android",
+      "relation": "uses_core",
+      "to": "sing-box"
+    },
+    {
+      "from": "nekobox-android",
+      "relation": "supports_format",
+      "to": "URI/Base64"
+    },
+    {
+      "from": "nekobox-android",
+      "relation": "supports_format",
+      "to": "sing-box JSON"
+    },
+    {
+      "from": "nekobox-android",
+      "relation": "runs_on",
+      "to": "android"
+    },
+    {
+      "from": "sing-box-android",
+      "relation": "uses_core",
+      "to": "sing-box"
+    },
+    {
+      "from": "sing-box-android",
+      "relation": "supports_format",
+      "to": "sing-box JSON"
+    },
+    {
+      "from": "sing-box-android",
+      "relation": "runs_on",
+      "to": "android"
+    },
+    {
+      "from": "shadowrocket",
+      "relation": "uses_core",
+      "to": "自研/多协议引擎"
+    },
+    {
+      "from": "shadowrocket",
+      "relation": "supports_format",
+      "to": "URI/Base64"
+    },
+    {
+      "from": "shadowrocket",
+      "relation": "supports_format",
+      "to": "Shadowrocket Conf"
+    },
+    {
+      "from": "shadowrocket",
+      "relation": "supports_format",
+      "to": "部分Clash配置"
+    },
+    {
+      "from": "shadowrocket",
+      "relation": "runs_on",
+      "to": "ios"
+    },
+    {
+      "from": "stash",
+      "relation": "uses_core",
+      "to": "Clash规则兼容内核"
+    },
+    {
+      "from": "stash",
+      "relation": "supports_format",
+      "to": "Clash YAML"
+    },
+    {
+      "from": "stash",
+      "relation": "runs_on",
+      "to": "ios"
+    },
+    {
+      "from": "quantumult-x",
+      "relation": "uses_core",
+      "to": "自研规则引擎"
+    },
+    {
+      "from": "quantumult-x",
+      "relation": "supports_format",
+      "to": "Quantumult X Conf"
+    },
+    {
+      "from": "quantumult-x",
+      "relation": "supports_format",
+      "to": "节点URI"
+    },
+    {
+      "from": "quantumult-x",
+      "relation": "runs_on",
+      "to": "ios"
+    },
+    {
+      "from": "surge-ios",
+      "relation": "uses_core",
+      "to": "Surge 引擎"
+    },
+    {
+      "from": "surge-ios",
+      "relation": "supports_format",
+      "to": "Surge Conf"
+    },
+    {
+      "from": "surge-ios",
+      "relation": "runs_on",
+      "to": "ios"
+    },
+    {
+      "from": "sing-box-ios",
+      "relation": "uses_core",
+      "to": "sing-box"
+    },
+    {
+      "from": "sing-box-ios",
+      "relation": "supports_format",
+      "to": "sing-box JSON"
+    },
+    {
+      "from": "sing-box-ios",
+      "relation": "runs_on",
+      "to": "ios"
+    },
+    {
+      "from": "streisand",
+      "relation": "uses_core",
+      "to": "Xray / sing-box 等"
+    },
+    {
+      "from": "streisand",
+      "relation": "supports_format",
+      "to": "URI/Base64"
+    },
+    {
+      "from": "streisand",
+      "relation": "supports_format",
+      "to": "JSON"
+    },
+    {
+      "from": "streisand",
+      "relation": "runs_on",
+      "to": "ios"
+    },
+    {
+      "from": "potatso",
+      "relation": "uses_core",
+      "to": "Mihomo 兼容/多协议"
+    },
+    {
+      "from": "potatso",
+      "relation": "supports_format",
+      "to": "URI"
+    },
+    {
+      "from": "potatso",
+      "relation": "supports_format",
+      "to": "Mihomo兼容配置（按版本核实）"
+    },
+    {
+      "from": "potatso",
+      "relation": "runs_on",
+      "to": "ios"
+    },
+    {
+      "from": "oneclick",
+      "relation": "uses_core",
+      "to": "轻量多协议"
+    },
+    {
+      "from": "oneclick",
+      "relation": "supports_format",
+      "to": "订阅链接"
+    },
+    {
+      "from": "oneclick",
+      "relation": "supports_format",
+      "to": "URI"
+    },
+    {
+      "from": "oneclick",
+      "relation": "runs_on",
+      "to": "ios"
+    },
+    {
+      "from": "surge-mac",
+      "relation": "uses_core",
+      "to": "Surge 引擎"
+    },
+    {
+      "from": "surge-mac",
+      "relation": "supports_format",
+      "to": "Surge Conf"
+    },
+    {
+      "from": "surge-mac",
+      "relation": "runs_on",
+      "to": "macos"
+    },
+    {
+      "from": "sing-box-macos",
+      "relation": "uses_core",
+      "to": "sing-box"
+    },
+    {
+      "from": "sing-box-macos",
+      "relation": "supports_format",
+      "to": "sing-box JSON"
+    },
+    {
+      "from": "sing-box-macos",
+      "relation": "runs_on",
+      "to": "macos"
+    },
+    {
+      "from": "v2raya",
+      "relation": "uses_core",
+      "to": "Xray-core / v2ray-core"
+    },
+    {
+      "from": "v2raya",
+      "relation": "supports_format",
+      "to": "URI/Base64"
+    },
+    {
+      "from": "v2raya",
+      "relation": "supports_format",
+      "to": "订阅链接"
+    },
+    {
+      "from": "v2raya",
+      "relation": "runs_on",
+      "to": "windows"
+    },
+    {
+      "from": "v2raya",
+      "relation": "runs_on",
+      "to": "macos"
+    },
+    {
+      "from": "v2raya",
+      "relation": "runs_on",
+      "to": "linux"
+    },
+    {
+      "from": "sing-box-desktop",
+      "relation": "uses_core",
+      "to": "sing-box"
+    },
+    {
+      "from": "sing-box-desktop",
+      "relation": "supports_format",
+      "to": "sing-box JSON"
+    },
+    {
+      "from": "sing-box-desktop",
+      "relation": "runs_on",
+      "to": "windows"
+    },
+    {
+      "from": "sing-box-desktop",
+      "relation": "runs_on",
+      "to": "linux"
+    },
+    {
+      "from": "openclash",
+      "relation": "uses_core",
+      "to": "Mihomo / Clash"
+    },
+    {
+      "from": "openclash",
+      "relation": "supports_format",
+      "to": "Clash YAML"
+    },
+    {
+      "from": "openclash",
+      "relation": "runs_on",
+      "to": "openwrt"
+    },
+    {
+      "from": "passwall2",
+      "relation": "uses_core",
+      "to": "Xray / sing-box"
+    },
+    {
+      "from": "passwall2",
+      "relation": "supports_format",
+      "to": "URI/Base64"
+    },
+    {
+      "from": "passwall2",
+      "relation": "supports_format",
+      "to": "订阅链接"
+    },
+    {
+      "from": "passwall2",
+      "relation": "runs_on",
+      "to": "openwrt"
+    },
+    {
+      "from": "nikki",
+      "relation": "uses_core",
+      "to": "Mihomo"
+    },
+    {
+      "from": "nikki",
+      "relation": "supports_format",
+      "to": "Clash YAML"
+    },
+    {
+      "from": "nikki",
+      "relation": "runs_on",
+      "to": "openwrt"
+    },
+    {
+      "from": "homeproxy",
+      "relation": "uses_core",
+      "to": "sing-box"
+    },
+    {
+      "from": "homeproxy",
+      "relation": "supports_format",
+      "to": "sing-box JSON"
+    },
+    {
+      "from": "homeproxy",
+      "relation": "supports_format",
+      "to": "订阅链接"
+    },
+    {
+      "from": "homeproxy",
+      "relation": "runs_on",
+      "to": "openwrt"
+    },
+    {
+      "from": "guangsuyun",
+      "relation": "offers_plan",
+      "to": "guangsuyun-p01"
+    },
+    {
+      "from": "guangsuyun",
+      "relation": "offers_plan",
+      "to": "guangsuyun-p02"
+    },
+    {
+      "from": "guangsuyun",
+      "relation": "offers_plan",
+      "to": "guangsuyun-p03"
+    },
+    {
+      "from": "guangsuyun",
+      "relation": "offers_plan",
+      "to": "guangsuyun-p04"
+    },
+    {
+      "from": "guangsuyun",
+      "relation": "offers_plan",
+      "to": "guangsuyun-p05"
+    },
+    {
+      "from": "guangsuyun",
+      "relation": "offers_plan",
+      "to": "guangsuyun-p06"
+    },
+    {
+      "from": "guangsuyun",
+      "relation": "offers_plan",
+      "to": "guangsuyun-p07"
+    },
+    {
+      "from": "twilight",
+      "relation": "offers_plan",
+      "to": "twilight-p01"
+    },
+    {
+      "from": "twilight",
+      "relation": "offers_plan",
+      "to": "twilight-p02"
+    },
+    {
+      "from": "twilight",
+      "relation": "offers_plan",
+      "to": "twilight-p03"
+    },
+    {
+      "from": "twilight",
+      "relation": "offers_plan",
+      "to": "twilight-p04"
+    },
+    {
+      "from": "twilight",
+      "relation": "offers_plan",
+      "to": "twilight-p05"
+    },
+    {
+      "from": "twilight",
+      "relation": "offers_plan",
+      "to": "twilight-p06"
+    },
+    {
+      "from": "twilight",
+      "relation": "offers_plan",
+      "to": "twilight-p07"
+    },
+    {
+      "from": "twilight",
+      "relation": "offers_plan",
+      "to": "twilight-p08"
+    },
+    {
+      "from": "twilight",
+      "relation": "offers_plan",
+      "to": "twilight-p09"
+    },
+    {
+      "from": "flycat",
+      "relation": "offers_plan",
+      "to": "flycat-p01"
+    },
+    {
+      "from": "flycat",
+      "relation": "offers_plan",
+      "to": "flycat-p02"
+    },
+    {
+      "from": "flycat",
+      "relation": "offers_plan",
+      "to": "flycat-p03"
+    },
+    {
+      "from": "flycat",
+      "relation": "offers_plan",
+      "to": "flycat-p04"
+    },
+    {
+      "from": "flycat",
+      "relation": "offers_plan",
+      "to": "flycat-p05"
+    },
+    {
+      "from": "flycat",
+      "relation": "offers_plan",
+      "to": "flycat-p06"
+    },
+    {
+      "from": "flycat",
+      "relation": "offers_plan",
+      "to": "flycat-p07"
+    },
+    {
+      "from": "breezenet",
+      "relation": "offers_plan",
+      "to": "breezenet-p01"
+    },
+    {
+      "from": "breezenet",
+      "relation": "offers_plan",
+      "to": "breezenet-p02"
+    },
+    {
+      "from": "breezenet",
+      "relation": "offers_plan",
+      "to": "breezenet-p03"
+    },
+    {
+      "from": "breezenet",
+      "relation": "offers_plan",
+      "to": "breezenet-p04"
+    },
+    {
+      "from": "breezenet",
+      "relation": "offers_plan",
+      "to": "breezenet-p05"
+    },
+    {
+      "from": "breezenet",
+      "relation": "offers_plan",
+      "to": "breezenet-p06"
+    },
+    {
+      "from": "xingdaomeng",
+      "relation": "offers_plan",
+      "to": "xingdaomeng-p01"
+    },
+    {
+      "from": "xingdaomeng",
+      "relation": "offers_plan",
+      "to": "xingdaomeng-p02"
+    },
+    {
+      "from": "xingdaomeng",
+      "relation": "offers_plan",
+      "to": "xingdaomeng-p03"
+    },
+    {
+      "from": "xingdaomeng",
+      "relation": "offers_plan",
+      "to": "xingdaomeng-p04"
+    },
+    {
+      "from": "xingdaomeng",
+      "relation": "offers_plan",
+      "to": "xingdaomeng-p05"
+    },
+    {
+      "from": "xingdaomeng",
+      "relation": "offers_plan",
+      "to": "xingdaomeng-p06"
+    },
+    {
+      "from": "xingdaomeng",
+      "relation": "offers_plan",
+      "to": "xingdaomeng-p07"
+    },
+    {
+      "from": "xingdaomeng",
+      "relation": "offers_plan",
+      "to": "xingdaomeng-p08"
+    },
+    {
+      "from": "xingdaomeng",
+      "relation": "offers_plan",
+      "to": "xingdaomeng-p09"
+    },
+    {
+      "from": "invisible",
+      "relation": "offers_plan",
+      "to": "invisible-p01"
+    },
+    {
+      "from": "invisible",
+      "relation": "offers_plan",
+      "to": "invisible-p02"
+    },
+    {
+      "from": "invisible",
+      "relation": "offers_plan",
+      "to": "invisible-p03"
+    },
+    {
+      "from": "invisible",
+      "relation": "offers_plan",
+      "to": "invisible-p04"
+    },
+    {
+      "from": "invisible",
+      "relation": "offers_plan",
+      "to": "invisible-p05"
+    },
+    {
+      "from": "invisible",
+      "relation": "offers_plan",
+      "to": "invisible-p06"
+    },
+    {
+      "from": "invisible",
+      "relation": "offers_plan",
+      "to": "invisible-p07"
+    },
+    {
+      "from": "invisible",
+      "relation": "offers_plan",
+      "to": "invisible-p08"
+    },
+    {
+      "from": "invisible",
+      "relation": "offers_plan",
+      "to": "invisible-p09"
+    },
+    {
+      "from": "u1s1",
+      "relation": "offers_plan",
+      "to": "u1s1-p01"
+    },
+    {
+      "from": "u1s1",
+      "relation": "offers_plan",
+      "to": "u1s1-p02"
+    },
+    {
+      "from": "u1s1",
+      "relation": "offers_plan",
+      "to": "u1s1-p03"
+    },
+    {
+      "from": "u1s1",
+      "relation": "offers_plan",
+      "to": "u1s1-p04"
+    },
+    {
+      "from": "u1s1",
+      "relation": "offers_plan",
+      "to": "u1s1-p05"
+    },
+    {
+      "from": "weitu",
+      "relation": "offers_plan",
+      "to": "weitu-p01"
+    },
+    {
+      "from": "weitu",
+      "relation": "offers_plan",
+      "to": "weitu-p02"
+    },
+    {
+      "from": "weitu",
+      "relation": "offers_plan",
+      "to": "weitu-p03"
+    },
+    {
+      "from": "weitu",
+      "relation": "offers_plan",
+      "to": "weitu-p04"
+    },
+    {
+      "from": "weitu",
+      "relation": "offers_plan",
+      "to": "weitu-p05"
+    },
+    {
+      "from": "weitu",
+      "relation": "offers_plan",
+      "to": "weitu-p06"
+    },
+    {
+      "from": "weitu",
+      "relation": "offers_plan",
+      "to": "weitu-p07"
+    },
+    {
+      "from": "weitu",
+      "relation": "offers_plan",
+      "to": "weitu-p08"
+    },
+    {
+      "from": "weitu",
+      "relation": "offers_plan",
+      "to": "weitu-p09"
+    },
+    {
+      "from": "weitu",
+      "relation": "offers_plan",
+      "to": "weitu-p10"
+    },
+    {
+      "from": "kuaili",
+      "relation": "offers_plan",
+      "to": "kuaili-p01"
+    },
+    {
+      "from": "kuaili",
+      "relation": "offers_plan",
+      "to": "kuaili-p02"
+    },
+    {
+      "from": "kuaili",
+      "relation": "offers_plan",
+      "to": "kuaili-p03"
+    },
+    {
+      "from": "kuaili",
+      "relation": "offers_plan",
+      "to": "kuaili-p04"
+    },
+    {
+      "from": "kuaili",
+      "relation": "offers_plan",
+      "to": "kuaili-p05"
+    },
+    {
+      "from": "kuaili",
+      "relation": "offers_plan",
+      "to": "kuaili-p06"
+    },
+    {
+      "from": "ermaoyun",
+      "relation": "offers_plan",
+      "to": "ermaoyun-p01"
+    },
+    {
+      "from": "ermaoyun",
+      "relation": "offers_plan",
+      "to": "ermaoyun-p02"
+    },
+    {
+      "from": "ermaoyun",
+      "relation": "offers_plan",
+      "to": "ermaoyun-p03"
+    },
+    {
+      "from": "ermaoyun",
+      "relation": "offers_plan",
+      "to": "ermaoyun-p04"
+    },
+    {
+      "from": "ermaoyun",
+      "relation": "offers_plan",
+      "to": "ermaoyun-p05"
+    },
+    {
+      "from": "ermaoyun",
+      "relation": "offers_plan",
+      "to": "ermaoyun-p06"
+    },
+    {
+      "from": "roxi",
+      "relation": "offers_plan",
+      "to": "roxi-p01"
+    },
+    {
+      "from": "roxi",
+      "relation": "offers_plan",
+      "to": "roxi-p02"
+    },
+    {
+      "from": "roxi",
+      "relation": "offers_plan",
+      "to": "roxi-p03"
+    },
+    {
+      "from": "roxi",
+      "relation": "offers_plan",
+      "to": "roxi-p04"
+    },
+    {
+      "from": "roxi",
+      "relation": "offers_plan",
+      "to": "roxi-p05"
+    },
+    {
+      "from": "roxi",
+      "relation": "offers_plan",
+      "to": "roxi-p06"
+    },
+    {
+      "from": "xiaoming-cloud",
+      "relation": "offers_plan",
+      "to": "xiaoming-cloud-p01"
+    },
+    {
+      "from": "xiaoming-cloud",
+      "relation": "offers_plan",
+      "to": "xiaoming-cloud-p02"
+    },
+    {
+      "from": "xiaoming-cloud",
+      "relation": "offers_plan",
+      "to": "xiaoming-cloud-p03"
+    },
+    {
+      "from": "xiaoming-cloud",
+      "relation": "offers_plan",
+      "to": "xiaoming-cloud-p04"
+    },
+    {
+      "from": "xiaoming-cloud",
+      "relation": "offers_plan",
+      "to": "xiaoming-cloud-p05"
+    },
+    {
+      "from": "worryfree",
+      "relation": "offers_plan",
+      "to": "worryfree-p01"
+    },
+    {
+      "from": "worryfree",
+      "relation": "offers_plan",
+      "to": "worryfree-p02"
+    },
+    {
+      "from": "worryfree",
+      "relation": "offers_plan",
+      "to": "worryfree-p03"
+    },
+    {
+      "from": "worryfree",
+      "relation": "offers_plan",
+      "to": "worryfree-p04"
+    },
+    {
+      "from": "worryfree",
+      "relation": "offers_plan",
+      "to": "worryfree-p05"
+    },
+    {
+      "from": "worryfree",
+      "relation": "offers_plan",
+      "to": "worryfree-p06"
+    },
+    {
+      "from": "worryfree",
+      "relation": "offers_plan",
+      "to": "worryfree-p07"
+    },
+    {
+      "from": "firefly",
+      "relation": "offers_plan",
+      "to": "firefly-p01"
+    },
+    {
+      "from": "firefly",
+      "relation": "offers_plan",
+      "to": "firefly-p02"
+    },
+    {
+      "from": "firefly",
+      "relation": "offers_plan",
+      "to": "firefly-p03"
+    },
+    {
+      "from": "firefly",
+      "relation": "offers_plan",
+      "to": "firefly-p04"
+    },
+    {
+      "from": "firefly",
+      "relation": "offers_plan",
+      "to": "firefly-p05"
+    },
+    {
+      "from": "firefly",
+      "relation": "offers_plan",
+      "to": "firefly-p06"
+    },
+    {
+      "from": "firefly",
+      "relation": "offers_plan",
+      "to": "firefly-p07"
+    },
+    {
+      "from": "firefly",
+      "relation": "offers_plan",
+      "to": "firefly-p08"
+    },
+    {
+      "from": "firefly",
+      "relation": "offers_plan",
+      "to": "firefly-p09"
+    },
+    {
+      "from": "firefly",
+      "relation": "offers_plan",
+      "to": "firefly-p10"
+    },
+    {
+      "from": "firefly",
+      "relation": "offers_plan",
+      "to": "firefly-p11"
+    },
+    {
+      "from": "firefly",
+      "relation": "offers_plan",
+      "to": "firefly-p12"
+    },
+    {
+      "from": "firefly",
+      "relation": "offers_plan",
+      "to": "firefly-p13"
+    },
+    {
+      "from": "firefly",
+      "relation": "offers_plan",
+      "to": "firefly-p14"
+    },
+    {
+      "from": "firefly",
+      "relation": "offers_plan",
+      "to": "firefly-p15"
+    },
+    {
+      "from": "firefly",
+      "relation": "offers_plan",
+      "to": "firefly-p16"
+    },
+    {
+      "from": "firefly",
+      "relation": "offers_plan",
+      "to": "firefly-p17"
+    },
+    {
+      "from": "firefly",
+      "relation": "offers_plan",
+      "to": "firefly-p18"
+    },
+    {
+      "from": "firefly",
+      "relation": "offers_plan",
+      "to": "firefly-p19"
+    },
+    {
+      "from": "firefly",
+      "relation": "offers_plan",
+      "to": "firefly-p20"
+    },
+    {
+      "from": "firefly",
+      "relation": "offers_plan",
+      "to": "firefly-p21"
+    },
+    {
+      "from": "firefly",
+      "relation": "offers_plan",
+      "to": "firefly-p22"
+    },
+    {
+      "from": "firefly",
+      "relation": "offers_plan",
+      "to": "firefly-p23"
+    },
+    {
+      "from": "firefly",
+      "relation": "offers_plan",
+      "to": "firefly-p24"
+    },
+    {
+      "from": "firefly",
+      "relation": "offers_plan",
+      "to": "firefly-p25"
+    },
+    {
+      "from": "firefly",
+      "relation": "offers_plan",
+      "to": "firefly-p26"
+    },
+    {
+      "from": "civetnet",
+      "relation": "offers_plan",
+      "to": "civetnet-p01"
+    },
+    {
+      "from": "civetnet",
+      "relation": "offers_plan",
+      "to": "civetnet-p02"
+    },
+    {
+      "from": "civetnet",
+      "relation": "offers_plan",
+      "to": "civetnet-p03"
+    },
+    {
+      "from": "civetnet",
+      "relation": "offers_plan",
+      "to": "civetnet-p04"
+    },
+    {
+      "from": "civetnet",
+      "relation": "offers_plan",
+      "to": "civetnet-p05"
+    },
+    {
+      "from": "civetnet",
+      "relation": "offers_plan",
+      "to": "civetnet-p06"
+    },
+    {
+      "from": "yifanyun",
+      "relation": "offers_plan",
+      "to": "yifanyun-p01"
+    },
+    {
+      "from": "yifanyun",
+      "relation": "offers_plan",
+      "to": "yifanyun-p02"
+    },
+    {
+      "from": "yifanyun",
+      "relation": "offers_plan",
+      "to": "yifanyun-p03"
+    },
+    {
+      "from": "yifanyun",
+      "relation": "offers_plan",
+      "to": "yifanyun-p04"
+    },
+    {
+      "from": "yifanyun",
+      "relation": "offers_plan",
+      "to": "yifanyun-p05"
+    },
+    {
+      "from": "yifanyun",
+      "relation": "offers_plan",
+      "to": "yifanyun-p06"
+    },
+    {
+      "from": "yifanyun",
+      "relation": "offers_plan",
+      "to": "yifanyun-p07"
+    },
+    {
+      "from": "yifanyun",
+      "relation": "offers_plan",
+      "to": "yifanyun-p08"
+    },
+    {
+      "from": "sogoyun",
+      "relation": "offers_plan",
+      "to": "sogoyun-p01"
+    },
+    {
+      "from": "sogoyun",
+      "relation": "offers_plan",
+      "to": "sogoyun-p02"
+    },
+    {
+      "from": "sogoyun",
+      "relation": "offers_plan",
+      "to": "sogoyun-p03"
+    },
+    {
+      "from": "sogoyun",
+      "relation": "offers_plan",
+      "to": "sogoyun-p04"
+    },
+    {
+      "from": "sogoyun",
+      "relation": "offers_plan",
+      "to": "sogoyun-p05"
+    },
+    {
+      "from": "sogoyun",
+      "relation": "offers_plan",
+      "to": "sogoyun-p06"
+    },
+    {
+      "from": "sogoyun",
+      "relation": "offers_plan",
+      "to": "sogoyun-p07"
+    },
+    {
+      "from": "sogoyun",
+      "relation": "offers_plan",
+      "to": "sogoyun-p08"
+    },
+    {
+      "from": "sogoyun",
+      "relation": "offers_plan",
+      "to": "sogoyun-p09"
+    },
+    {
+      "from": "flashleap",
+      "relation": "offers_plan",
+      "to": "flashleap-p01"
+    },
+    {
+      "from": "flashleap",
+      "relation": "offers_plan",
+      "to": "flashleap-p02"
+    },
+    {
+      "from": "flashleap",
+      "relation": "offers_plan",
+      "to": "flashleap-p03"
+    },
+    {
+      "from": "flashleap",
+      "relation": "offers_plan",
+      "to": "flashleap-p04"
+    },
+    {
+      "from": "flashleap",
+      "relation": "offers_plan",
+      "to": "flashleap-p05"
+    },
+    {
+      "from": "globalcloud",
+      "relation": "offers_plan",
+      "to": "globalcloud-p01"
+    },
+    {
+      "from": "globalcloud",
+      "relation": "offers_plan",
+      "to": "globalcloud-p02"
+    },
+    {
+      "from": "globalcloud",
+      "relation": "offers_plan",
+      "to": "globalcloud-p03"
+    },
+    {
+      "from": "globalcloud",
+      "relation": "offers_plan",
+      "to": "globalcloud-p04"
+    },
+    {
+      "from": "globalcloud",
+      "relation": "offers_plan",
+      "to": "globalcloud-p05"
+    },
+    {
+      "from": "globalcloud",
+      "relation": "offers_plan",
+      "to": "globalcloud-p06"
+    },
+    {
+      "from": "globalcloud",
+      "relation": "offers_plan",
+      "to": "globalcloud-p07"
+    },
+    {
+      "from": "globalcloud",
+      "relation": "offers_plan",
+      "to": "globalcloud-p08"
+    },
+    {
+      "from": "globalcloud",
+      "relation": "offers_plan",
+      "to": "globalcloud-p09"
+    },
+    {
+      "from": "lingdongcloud",
+      "relation": "offers_plan",
+      "to": "lingdongcloud-p01"
+    },
+    {
+      "from": "lingdongcloud",
+      "relation": "offers_plan",
+      "to": "lingdongcloud-p02"
+    },
+    {
+      "from": "lingdongcloud",
+      "relation": "offers_plan",
+      "to": "lingdongcloud-p03"
+    },
+    {
+      "from": "lingdongcloud",
+      "relation": "offers_plan",
+      "to": "lingdongcloud-p04"
+    },
+    {
+      "from": "lingdongcloud",
+      "relation": "offers_plan",
+      "to": "lingdongcloud-p05"
+    },
+    {
+      "from": "lingdongcloud",
+      "relation": "offers_plan",
+      "to": "lingdongcloud-p06"
+    },
+    {
+      "from": "lingdongcloud",
+      "relation": "offers_plan",
+      "to": "lingdongcloud-p07"
+    },
+    {
+      "from": "lingdongcloud",
+      "relation": "offers_plan",
+      "to": "lingdongcloud-p08"
+    },
+    {
+      "from": "lingdongcloud",
+      "relation": "offers_plan",
+      "to": "lingdongcloud-p09"
+    },
+    {
+      "from": "lingdongcloud",
+      "relation": "offers_plan",
+      "to": "lingdongcloud-p10"
+    },
+    {
+      "from": "lingdongcloud",
+      "relation": "offers_plan",
+      "to": "lingdongcloud-p11"
+    },
+    {
+      "from": "lingdongcloud",
+      "relation": "offers_plan",
+      "to": "lingdongcloud-p12"
+    },
+    {
+      "from": "lingdongcloud",
+      "relation": "offers_plan",
+      "to": "lingdongcloud-p13"
+    },
+    {
+      "from": "lingdongcloud",
+      "relation": "offers_plan",
+      "to": "lingdongcloud-p14"
+    },
+    {
+      "from": "lingdongcloud",
+      "relation": "offers_plan",
+      "to": "lingdongcloud-p15"
+    },
+    {
+      "from": "lingdongcloud",
+      "relation": "offers_plan",
+      "to": "lingdongcloud-p16"
+    },
+    {
+      "from": "lingdongcloud",
+      "relation": "offers_plan",
+      "to": "lingdongcloud-p17"
+    },
+    {
+      "from": "lingdongcloud",
+      "relation": "offers_plan",
+      "to": "lingdongcloud-p18"
+    },
+    {
+      "from": "lingdongcloud",
+      "relation": "offers_plan",
+      "to": "lingdongcloud-p19"
+    },
+    {
+      "from": "lingdongcloud",
+      "relation": "offers_plan",
+      "to": "lingdongcloud-p20"
+    },
+    {
+      "from": "lingdongcloud",
+      "relation": "offers_plan",
+      "to": "lingdongcloud-p21"
+    },
+    {
+      "from": "lingdongcloud",
+      "relation": "offers_plan",
+      "to": "lingdongcloud-p22"
+    },
+    {
+      "from": "lingdongcloud",
+      "relation": "offers_plan",
+      "to": "lingdongcloud-p23"
+    },
+    {
+      "from": "lingdongcloud",
+      "relation": "offers_plan",
+      "to": "lingdongcloud-p24"
+    },
+    {
+      "from": "lingdongcloud",
+      "relation": "offers_plan",
+      "to": "lingdongcloud-p25"
+    },
+    {
+      "from": "lingdongcloud",
+      "relation": "offers_plan",
+      "to": "lingdongcloud-p26"
+    },
+    {
+      "from": "lingdongcloud",
+      "relation": "offers_plan",
+      "to": "lingdongcloud-p27"
+    },
+    {
+      "from": "lingdongcloud",
+      "relation": "offers_plan",
+      "to": "lingdongcloud-p28"
+    },
+    {
+      "from": "lingdongcloud",
+      "relation": "offers_plan",
+      "to": "lingdongcloud-p29"
+    },
+    {
+      "from": "wavenet",
+      "relation": "offers_plan",
+      "to": "wavenet-p01"
+    },
+    {
+      "from": "wavenet",
+      "relation": "offers_plan",
+      "to": "wavenet-p02"
+    },
+    {
+      "from": "wavenet",
+      "relation": "offers_plan",
+      "to": "wavenet-p03"
+    },
+    {
+      "from": "wavenet",
+      "relation": "offers_plan",
+      "to": "wavenet-p04"
+    },
+    {
+      "from": "wavenet",
+      "relation": "offers_plan",
+      "to": "wavenet-p05"
+    },
+    {
+      "from": "wavenet",
+      "relation": "offers_plan",
+      "to": "wavenet-p06"
+    },
+    {
+      "from": "wavenet",
+      "relation": "offers_plan",
+      "to": "wavenet-p07"
+    },
+    {
+      "from": "wavenet",
+      "relation": "offers_plan",
+      "to": "wavenet-p08"
+    },
+    {
+      "from": "wavenet",
+      "relation": "offers_plan",
+      "to": "wavenet-p09"
+    },
+    {
+      "from": "wavenet",
+      "relation": "offers_plan",
+      "to": "wavenet-p10"
+    },
+    {
+      "from": "wavenet",
+      "relation": "offers_plan",
+      "to": "wavenet-p11"
+    },
+    {
+      "from": "wavenet",
+      "relation": "offers_plan",
+      "to": "wavenet-p12"
+    },
+    {
+      "from": "wavenet",
+      "relation": "offers_plan",
+      "to": "wavenet-p13"
+    },
+    {
+      "from": "wavenet",
+      "relation": "offers_plan",
+      "to": "wavenet-p14"
+    },
+    {
+      "from": "wavenet",
+      "relation": "offers_plan",
+      "to": "wavenet-p15"
+    },
+    {
+      "from": "wavenet",
+      "relation": "offers_plan",
+      "to": "wavenet-p16"
+    },
+    {
+      "from": "wavenet",
+      "relation": "offers_plan",
+      "to": "wavenet-p17"
+    },
+    {
+      "from": "wavenet",
+      "relation": "offers_plan",
+      "to": "wavenet-p18"
+    },
+    {
+      "from": "wavenet",
+      "relation": "offers_plan",
+      "to": "wavenet-p19"
+    },
+    {
+      "from": "wavenet",
+      "relation": "offers_plan",
+      "to": "wavenet-p20"
+    },
+    {
+      "from": "wavenet",
+      "relation": "offers_plan",
+      "to": "wavenet-p21"
+    },
+    {
+      "from": "wavenet",
+      "relation": "offers_plan",
+      "to": "wavenet-p22"
+    },
+    {
+      "from": "wavenet",
+      "relation": "offers_plan",
+      "to": "wavenet-p23"
+    },
+    {
+      "from": "wavenet",
+      "relation": "offers_plan",
+      "to": "wavenet-p24"
+    },
+    {
+      "from": "wavenet",
+      "relation": "offers_plan",
+      "to": "wavenet-p25"
+    },
+    {
+      "from": "wavenet",
+      "relation": "offers_plan",
+      "to": "wavenet-p26"
+    },
+    {
+      "from": "wavenet",
+      "relation": "offers_plan",
+      "to": "wavenet-p27"
+    },
+    {
+      "from": "wavenet",
+      "relation": "offers_plan",
+      "to": "wavenet-p28"
+    },
+    {
+      "from": "wavenet",
+      "relation": "offers_plan",
+      "to": "wavenet-p29"
+    },
+    {
+      "from": "edgenova",
+      "relation": "offers_plan",
+      "to": "edgenova-p01"
+    },
+    {
+      "from": "edgenova",
+      "relation": "offers_plan",
+      "to": "edgenova-p02"
+    },
+    {
+      "from": "edgenova",
+      "relation": "offers_plan",
+      "to": "edgenova-p03"
+    },
+    {
+      "from": "edgenova",
+      "relation": "offers_plan",
+      "to": "edgenova-p04"
+    },
+    {
+      "from": "edgenova",
+      "relation": "offers_plan",
+      "to": "edgenova-p05"
+    },
+    {
+      "from": "edgenova",
+      "relation": "offers_plan",
+      "to": "edgenova-p06"
+    },
+    {
+      "from": "edgenova",
+      "relation": "offers_plan",
+      "to": "edgenova-p07"
+    },
+    {
+      "from": "edgenova",
+      "relation": "offers_plan",
+      "to": "edgenova-p08"
+    },
+    {
+      "from": "edgenova",
+      "relation": "offers_plan",
+      "to": "edgenova-p09"
+    },
+    {
+      "from": "edgenova",
+      "relation": "offers_plan",
+      "to": "edgenova-p10"
+    },
+    {
+      "from": "edgenova",
+      "relation": "offers_plan",
+      "to": "edgenova-p11"
+    },
+    {
+      "from": "edgenova",
+      "relation": "offers_plan",
+      "to": "edgenova-p12"
+    },
+    {
+      "from": "edgenova",
+      "relation": "offers_plan",
+      "to": "edgenova-p13"
+    },
+    {
+      "from": "edgenova",
+      "relation": "offers_plan",
+      "to": "edgenova-p14"
+    },
+    {
+      "from": "edgenova",
+      "relation": "offers_plan",
+      "to": "edgenova-p15"
+    },
+    {
+      "from": "edgenova",
+      "relation": "offers_plan",
+      "to": "edgenova-p16"
+    },
+    {
+      "from": "edgenova",
+      "relation": "offers_plan",
+      "to": "edgenova-p17"
+    },
+    {
+      "from": "edgenova",
+      "relation": "offers_plan",
+      "to": "edgenova-p18"
+    },
+    {
+      "from": "sd-chatgpt",
+      "relation": "reuses_primary_entity",
+      "to": "ai-chatgpt"
+    },
+    {
+      "from": "sd-claude",
+      "relation": "reuses_primary_entity",
+      "to": "ai-claude"
+    },
+    {
+      "from": "sd-gemini",
+      "relation": "reuses_primary_entity",
+      "to": "ai-gemini"
+    },
+    {
+      "from": "sd-deepseek",
+      "relation": "reuses_primary_entity",
+      "to": "ai-deepseek"
+    },
+    {
+      "from": "sd-kimi",
+      "relation": "reuses_primary_entity",
+      "to": "ai-kimi"
+    },
+    {
+      "from": "sd-doubao",
+      "relation": "reuses_primary_entity",
+      "to": "ai-doubao"
+    },
+    {
+      "from": "sd-midjourney",
+      "relation": "reuses_primary_entity",
+      "to": "ai-midjourney"
+    },
+    {
+      "from": "sd-chatgpt-image",
+      "relation": "reuses_primary_entity",
+      "to": "ai-chatgpt-image"
+    },
+    {
+      "from": "sd-firefly",
+      "relation": "reuses_primary_entity",
+      "to": "ai-adobe-firefly"
+    },
+    {
+      "from": "sd-canva",
+      "relation": "reuses_primary_entity",
+      "to": "ai-canva-ai"
+    },
+    {
+      "from": "sd-flux",
+      "relation": "reuses_primary_entity",
+      "to": "ai-flux"
+    },
+    {
+      "from": "sd-kling",
+      "relation": "reuses_primary_entity",
+      "to": "ai-keling"
+    },
+    {
+      "from": "sd-runway",
+      "relation": "reuses_primary_entity",
+      "to": "ai-runway"
+    },
+    {
+      "from": "sd-google-flow",
+      "relation": "reuses_primary_entity",
+      "to": "ai-google-flow"
+    },
+    {
+      "from": "sd-jimeng",
+      "relation": "reuses_primary_entity",
+      "to": "ai-jimeng"
+    },
+    {
+      "from": "sd-elevenlabs",
+      "relation": "reuses_primary_entity",
+      "to": "ai-elevenlabs"
+    },
+    {
+      "from": "sd-suno",
+      "relation": "reuses_primary_entity",
+      "to": "ai-suno"
+    },
+    {
+      "from": "sd-udio",
+      "relation": "reuses_primary_entity",
+      "to": "ai-udio"
+    }
+  ]
+}

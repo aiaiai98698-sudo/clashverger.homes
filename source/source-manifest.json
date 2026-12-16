@@ -1,0 +1,97 @@
+{
+  "generatedAt": "2026-12-16",
+  "documents": [
+    {
+      "id": "src-chart-style",
+      "title": "机场品牌图表样式 V2.0",
+      "fileName": "机场品牌图表样式.txt",
+      "bytes": 32798,
+      "sha256": "2E3AAA677574CD50EFF4722FF6AEF416A9BC1CF9078297E6F13CDCEE0AA64D01",
+      "status": "read_complete"
+    },
+    {
+      "id": "src-content-matrix",
+      "title": "通用全站内容矩阵生产系统 V3.0",
+      "fileName": "通用全站内容矩阵生产系统 V3.0.txt",
+      "bytes": 55200,
+      "sha256": "E809D7FCFFD3B3D45FA7F55FF6A901C96F24C973DD5B5BB0596CA680416BD578",
+      "status": "read_complete"
+    },
+    {
+      "id": "src-clients",
+      "title": "通用机场代理客户端大全与 SEO/GEO/AEO 知识库 V2.0",
+      "fileName": "通用机场代理客户端大全与SEO_GEO_AEO知识库_V2.0.txt",
+      "bytes": 128894,
+      "sha256": "F7A34E3F9C9E6969A90C77B7F63AFC2222191E6A9C763349AC7A4B22611FBA8E",
+      "status": "read_complete",
+      "recordsImported": 28
+    },
+    {
+      "id": "src-free-resources",
+      "title": "通用免费资源分享大全与 SEO/GEO/AEO 知识库 V1.0",
+      "fileName": "通用免费资源分享大全与SEO_GEO_AEO知识库_V1.0.txt",
+      "bytes": 168556,
+      "sha256": "626300D1AE68A580E19C5B95741BF243232656F733FC1F6ACE7628B3AD2976B2",
+      "status": "read_complete",
+      "recordsImported": 48
+    },
+    {
+      "id": "src-ai-tools",
+      "title": "通用 AI 工具大全与 SEO/GEO/AEO 知识库 V1.0",
+      "fileName": "通用AI工具大全与SEO_GEO_AEO知识库_V1.0.txt",
+      "bytes": 155625,
+      "sha256": "CC6FCDF7F9377382EC1A197CEBC752D0821793A919BEA7B6AADA546256ED3481",
+      "status": "read_complete",
+      "recordsImported": 45
+    },
+    {
+      "id": "src-short-drama",
+      "title": "通用 AI 短剧与 AI 漫剧制作大全及 SEO/GEO/AEO 知识库 V1.0",
+      "fileName": "通用AI短剧与AI漫剧制作大全及SEO_GEO_AEO知识库 V1.0.txt",
+      "bytes": 163678,
+      "sha256": "5C08A83209B9B990FD60CBD07B9F8CE1B4E4118314B2EA67EDA77980B7771B63",
+      "status": "read_complete",
+      "recordsImported": 40
+    },
+    {
+      "id": "src-brands-v22",
+      "title": "推广机场品牌清单 SEO/GEO/AEO 全品牌增强版 V2.2",
+      "fileName": "推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+      "bytes": 397118,
+      "sha256": "4284BD40BD57BE1F446936BFF510BC29EBF312A5A7ED4AE9EDE6DBE9E767CB62",
+      "status": "read_complete",
+      "brandsImported": 34,
+      "plansImported": 231
+    },
+    {
+      "id": "src-guangsuyun",
+      "title": "主推光速云品牌信息",
+      "fileName": "主推光速云品牌信息.txt",
+      "bytes": 4837,
+      "sha256": "E6849320840740AFDF28DC40FD69EB778E311077EB7FC094D1B5D764CDFD1F5B",
+      "status": "read_complete"
+    },
+    {
+      "id": "src-fusion",
+      "title": "八份知识资料融合补充指令 V2.0",
+      "fileName": "八份知识资料融合补充指令 V2.0.txt",
+      "bytes": 9927,
+      "sha256": "5CC94BFABEA0436A0B545A285B7CF7B8713A89DE018499D75ECF92C256349C21",
+      "status": "read_complete"
+    }
+  ],
+  "mediaPackages": [
+    {
+      "id": "media-speedtest-20260811",
+      "package": "机场测速实测资料包_2026-08-11_发布整理版_V2",
+      "assetsImported": 18,
+      "note": "含16张2026-08-11测速PNG与2张2026-07-18无忧链接JPG"
+    },
+    {
+      "id": "media-guangsuyun-20260819",
+      "package": "光速云测试图解锁图",
+      "assetsImported": 5,
+      "note": "2026-08-19 MiaoKo 三网测速与流媒体/AI解锁截图"
+    }
+  ]
+}

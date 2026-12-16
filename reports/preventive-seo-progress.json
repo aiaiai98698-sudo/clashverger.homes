@@ -1,0 +1,79 @@
+{
+  "project": "clash订阅软件 (clashverger.homes)",
+  "auditVersion": "V2.0 (Read-Only)",
+  "auditTimestamp": "2026-12-16T23:41:00+08:00",
+  "environment": "local_dist_candidate + local_vitepress_preview (http://localhost:4173/)",
+  "authorization": "read_only_audit_no_source_edits_no_deploy_no_submissions",
+  "baseline": {
+    "framework": "VitePress 1.6.4 + Vue 3 + TypeScript + Pagefind 1.6.0",
+    "canonicalDomain": "https://clashverger.homes",
+    "indexableDefault": true,
+    "htmlFilesTotal": 153,
+    "sitemapUrlsTotal": 151,
+    "totalBuiltHanChars": 483825,
+    "keywordMapRows": 2700,
+    "browserSampleUrls": 34,
+    "viewportsTested": [320, 375, 390, 430, 768, 820, 1024, 1280, 1440, 1920]
+  },
+  "scoringSummary": {
+    "provisionalNote": "因生产服务器、真实搜索引擎爬虫访问及 GSC/Bing 授权数据尚未开通/未执行，本得分标记为“暂定”，仅代表本轮已执行本地检查的工程完成度，不代表搜索排名或算法评分。",
+    "totalCoveragePct": 84.75,
+    "weightedScoreOutOf100": 81.56,
+    "dimensions": [
+      { "id": "D1", "name": "抓取、索引及 Sitemap/Robots", "weightPct": 25, "coveragePct": 80.0, "score": 100.0, "pass": 4, "warn": 0, "fail": 0, "notRun": 1, "blocked": 0 },
+      { "id": "D2", "name": "内容原创性与商业合规", "weightPct": 20, "coveragePct": 100.0, "score": 50.0, "pass": 2, "warn": 1, "fail": 2, "notRun": 0, "blocked": 0 },
+      { "id": "D3", "name": "GEO/AEO 与内容完整性", "weightPct": 20, "coveragePct": 80.0, "score": 100.0, "pass": 4, "warn": 0, "fail": 0, "notRun": 0, "blocked": 1 },
+      { "id": "D4", "name": "事实证据及可信度", "weightPct": 15, "coveragePct": 75.0, "score": 83.33, "pass": 2, "warn": 1, "fail": 0, "notRun": 1, "blocked": 0 },
+      { "id": "D5", "name": "SEO Head、Schema、SERP 与分享", "weightPct": 10, "coveragePct": 100.0, "score": 87.5, "pass": 3, "warn": 1, "fail": 0, "notRun": 0, "blocked": 0 },
+      { "id": "D6", "name": "移动体验、性能、搜索与部署", "weightPct": 10, "coveragePct": 75.0, "score": 66.67, "pass": 1, "warn": 2, "fail": 0, "notRun": 1, "blocked": 0 }
+    ]
+  },
+  "completedChecks": [
+    "static_html_153_scan",
+    "sitemap_robots_rss_llms_parse",
+    "jsonld_schema_and_faq_sync_937",
+    "internal_link_graph_and_anchor_check_21366",
+    "affiliate_rel_and_disclosure_scan",
+    "keyword_url_map_2700_validation",
+    "han_ngram_similarity_scan",
+    "playwright_34_urls_and_10_viewports",
+    "js_disabled_10_urls_ssr_parity",
+    "pagefind_6_queries_validation"
+  ],
+  "blockedOrNotRun": [
+    "production_http_headers_and_cdn_cache",
+    "google_search_console_and_bing_export",
+    "field_cwv_lcp_inp_cls_75th_percentile",
+    "live_ai_crawler_citation_observation",
+    "external_brand_pricing_and_13_untested_isp_runs"
+  ],
+  "postFixRetest": {
+    "retestTimestamp": "2026-12-16T23:55:00+08:00",
+    "retestStatus": "ALL_EXECUTABLE_CHECKS_PASSED",
+    "baselineAfterFixes": {
+      "htmlFilesTotal": 153,
+      "sitemapUrlsTotal": 151,
+      "totalBuiltHanChars": 485040,
+      "pagefindIndexedWords": 65484,
+      "keywordMapRows": 2676,
+      "affiliateLinksChecked": 91,
+      "headingsChecked": 2456,
+      "internalLinksChecked": 21367,
+      "largestJsChunkKb": 285.0
+    },
+    "scoringSummaryAfterFixes": {
+      "provisionalNote": "仅重算本地可执行的 23 项检查（保持 84.75% 覆盖率分母不变）；4 项生产服务器/CDN 及第三方 Search Console 授权检查仍保留为 NOT_RUN / BLOCKED，未做虚构。",
+      "totalCoveragePct": 84.75,
+      "weightedScoreOutOf100": 100.0,
+      "resolvedFindings": ["FIND-001", "FIND-002", "FIND-003", "FIND-004", "FIND-005", "FIND-006", "FIND-007", "FIND-008"],
+      "dimensions": [
+        { "id": "D1", "name": "抓取、索引及 Sitemap/Robots", "weightPct": 25, "coveragePct": 80.0, "score": 100.0, "pass": 4, "warn": 0, "fail": 0, "notRun": 1, "blocked": 0 },
+        { "id": "D2", "name": "内容原创性与商业合规", "weightPct": 20, "coveragePct": 100.0, "score": 100.0, "pass": 5, "warn": 0, "fail": 0, "notRun": 0, "blocked": 0 },
+        { "id": "D3", "name": "GEO/AEO 与内容完整性", "weightPct": 20, "coveragePct": 80.0, "score": 100.0, "pass": 4, "warn": 0, "fail": 0, "notRun": 0, "blocked": 1 },
+        { "id": "D4", "name": "事实证据及可信度", "weightPct": 15, "coveragePct": 75.0, "score": 100.0, "pass": 3, "warn": 0, "fail": 0, "notRun": 1, "blocked": 0 },
+        { "id": "D5", "name": "SEO Head、Schema、SERP 与分享", "weightPct": 10, "coveragePct": 100.0, "score": 100.0, "pass": 4, "warn": 0, "fail": 0, "notRun": 0, "blocked": 0 },
+        { "id": "D6", "name": "移动体验、性能、搜索与部署", "weightPct": 10, "coveragePct": 75.0, "score": 100.0, "pass": 3, "warn": 0, "fail": 0, "notRun": 1, "blocked": 0 }
+      ]
+    }
+  }
+}

@@ -1,0 +1,154 @@
+url,page_type,source_file,source_han,built_han,h1,h2_count,h3_count,faq_schema_count,prose_sha12
+/404.html,error_404,docs/404.md,54,9,,0,0,0,7d6aaa7dccd2
+/about/,about_governance,docs/about/index.md,929,1047,关于 clash订阅软件 ( clashverger.homes ),5,3,3,5baaf3d62fe8
+/ai/,other,docs/ai/index.md,65,146,AI 工具与 AI 短剧专题导航,0,0,0,cc695c960266
+/ai/short-drama/,pillar_ai_short_drama,docs/ai/short-drama/index.md,821,5265,AI 短剧与 AI 漫剧制作专题：全流程工作流、工具数据库与成本治理,8,4,4,099afe3e996a
+/ai/tools/antigravity/,ai_tool_detail,docs/ai/tools/antigravity/index.md,835,934,Google Antigravity完整指南：编程开发功能、使用方法及费用条件,4,5,3,33b5f5ccc09b
+/ai/tools/chatgpt/,ai_tool_detail,docs/ai/tools/chatgpt/index.md,929,1036,ChatGPT完整指南：对话助手功能、使用方法及费用条件,5,5,3,92f0f0bd7143
+/ai/tools/claude/,ai_tool_detail,docs/ai/tools/claude/index.md,1000,1103,Claude完整指南：对话助手功能、使用方法及费用条件,5,5,3,7c39dacc14f8
+/ai/tools/codex/,ai_tool_detail,docs/ai/tools/codex/index.md,790,894,OpenAI Codex完整指南：编程开发功能、使用方法及费用条件,4,5,3,88db3ca0ee98
+/ai/tools/deepseek/,ai_tool_detail,docs/ai/tools/deepseek/index.md,961,1056,DeepSeek完整指南：对话助手功能、使用方法及费用条件,5,5,3,bdce965a9699
+/ai/tools/gemini/,ai_tool_detail,docs/ai/tools/gemini/index.md,926,1022,Gemini完整指南：对话助手功能、使用方法及费用条件,5,5,3,bf02108f1407
+/ai/tools/,ai_tool_detail,docs/ai/tools/index.md,87,172,重点 AI 工具深度档案,0,0,0,4ec026e5efd6
+/ai/tools/jimeng/,ai_tool_detail,docs/ai/tools/jimeng/index.md,1125,1229,即梦AI完整指南：视频制作功能、使用方法及费用条件,5,5,3,ebd7fce55707
+/ai/tools/kimi/,ai_tool_detail,docs/ai/tools/kimi/index.md,964,1062,Kimi完整指南：对话助手功能、使用方法及费用条件,5,5,3,781fe7dd7b5d
+/ai/tools/kling-ai/,ai_tool_detail,docs/ai/tools/kling-ai/index.md,837,942,可灵AI完整指南：视频制作功能、使用方法及费用条件,4,5,3,648af2e95b05
+/ai/tools/runway/,ai_tool_detail,docs/ai/tools/runway/index.md,1049,1149,Runway完整指南：视频制作功能、使用方法及费用条件,5,5,3,6e652f6c0a25
+/airports/backup/,cluster_airports,docs/airports/backup/index.md,3069,3324,备用与不限时流量机场专题（一次性总量核算与高可用灾备指南）,8,8,8,1ba1db2847c9
+/airports/beginner/,cluster_airports,docs/airports/beginner/index.md,3102,3240,新手订阅服务指南（从零下载安装、购前避坑到 10 分钟首次跑通）,7,8,8,35ca0a70619f
+/airports/clash-compatible/,cluster_airports,docs/airports/clash-compatible/index.md,3137,3662,Clash 兼容机场专题（第三方订阅核验与客户端适配全指南）,8,8,8,377524f29c11
+/airports/,hub_airports,docs/airports/index.md,6528,7085,综合机场推荐与透明商业披露专栏（34 家研究档案与选型决策）,7,21,10,2705a8dfb879
+/airports/iplc-iepl/,cluster_airports,docs/airports/iplc-iepl/index.md,3681,3847,高速与 IEPL/IPLC 专线机场研究（内网专线边界与 27 品牌证据对照）,7,8,8,a6c9c69c5c14
+/airports/multi-device/,cluster_airports,docs/airports/multi-device/index.md,2719,2863,多设备机场研究专题（设备并发政策、软路由接入与多端协同方案）,7,8,8,db49615743fc
+/airports/value/,cluster_airports,docs/airports/value/index.md,3479,4631,性价比机场研究专题（真实有效单价、倍率陷阱与预算分层）,8,8,8,f48b207db6bf
+/brands/breezenet/,brand_profile,docs/brands/breezenet/index.md,2621,2904,微风网络机场品牌评测与购买指南：详细价格表、清风年付与VLESS,9,9,6,52686562bb69
+/brands/civetnet/,brand_profile,docs/brands/civetnet/index.md,2101,2443,灵猫网络机场品牌评测与购买指南：85元年付、Small/Big与专属客户端,8,7,6,c1f94fcb5a09
+/brands/dalaoyun/,brand_profile,docs/brands/dalaoyun/index.md,2493,2755,大佬云机场品牌评测与购买指南：低预算60GB年付与实际支付核查,9,8,6,ec56260c5d1e
+/brands/edgenova/,brand_profile,docs/brands/edgenova/index.md,2106,2406,边缘节点机场历史资料与现行核查：历史极界套餐、限时月付与年付资料,8,6,6,34bd7694d17f
+/brands/ermaoyun/,brand_profile,docs/brands/ermaoyun/index.md,2408,2728,二猫云机场品牌评测与购买指南：20元130GB、89元年付与定制客户端,9,9,6,9df3b55db4b7
+/brands/firefly/,brand_profile,docs/brands/firefly/index.md,2512,2798,Firefly机场品牌评测与购买指南：96元年付、Lite系列与历史多周期产品,9,7,6,2504b45c4149
+/brands/flashleap/,brand_profile,docs/brands/flashleap/index.md,2012,2300,闪跃机场品牌评测与购买指南：24元150GB、96元年付与活动规则,8,7,6,d61bcf1685ad
+/brands/flycat/,brand_profile,docs/brands/flycat/index.md,2927,3296,飞猫云机场品牌评测与购买指南：专属客户端、84元学生版与新手使用,9,9,6,b777a9fe1a42
+/brands/globalcloud/,brand_profile,docs/brands/globalcloud/index.md,2095,2414,全球云机场品牌评测与购买指南：Trojan/Shadowsocks、99元年付与多周期,8,7,6,814d4717b97e
+/brands/guangnianti/,brand_profile,docs/brands/guangnianti/index.md,2216,2527,光年梯机场品牌评测与购买指南：18元110GB、IEPL与VLESS,9,8,6,4bc1d169ec6c
+/brands/guangsuyun/,brand_profile,docs/brands/guangsuyun/index.md,8994,10406,光速云机场深度评测与消费决策指南：四档新档、Clash兼容与实测证据研究,10,21,6,68aff6df1e4e
+/brands/huanqiuti/,brand_profile,docs/brands/huanqiuti/index.md,1857,2127,环球梯机场品牌评测与购买指南：60GB低预算年付与原始入口核对,8,6,6,3e0868301560
+/brands/,hub_brands,docs/brands/index.md,13,2680,34 家机场品牌数据库与研究索引,1,0,0,2f85f4fc407d
+/brands/invisible/,brand_profile,docs/brands/invisible/index.md,2675,2930,隐形人机场品牌评测与购买指南：专属客户端、24元144GB与IPLC,9,8,6,e7d7196a9849
+/brands/jilianyun/,brand_profile,docs/brands/jilianyun/index.md,2341,2679,极连云机场品牌评测与购买指南：18元100GB与光年梯同价位比较,9,8,6,da9bddc92e2b
+/brands/kexinyun/,brand_profile,docs/brands/kexinyun/index.md,1852,2190,可信云机场品牌评测与购买指南：25元150GB、第三方客户端与中性证据,9,6,6,5561e3cea50f
+/brands/kuaili/,brand_profile,docs/brands/kuaili/index.md,2627,2977,快狸机场品牌评测与购买指南：15元起、五档月付与第三方订阅限制,10,8,6,0b09e1d89810
+/brands/lingdongcloud/,brand_profile,docs/brands/lingdongcloud/index.md,2347,2647,灵动云机场历史资料与现行核查：2026年8月历史多周期、流量包与测试摘要,8,6,6,c44386319152
+/brands/liulianyun/,brand_profile,docs/brands/liulianyun/index.md,1883,2161,榴莲云机场品牌评测与购买指南：低预算年付、协议未知与兼容条件,8,6,6,46e46e802d57
+/brands/roxi/,brand_profile,docs/brands/roxi/index.md,2541,2815,Roxi机场品牌评测与购买指南：VIP/SVIP、免费套餐与设备权益,10,8,6,1693ae3c3b35
+/brands/shandianshu/,brand_profile,docs/brands/shandianshu/index.md,1830,2094,闪电鼠机场品牌评测与购买指南：60GB年付折算与季付优惠核对,8,6,6,22113766b08a
+/brands/shenxing/,brand_profile,docs/brands/shenxing/index.md,1885,2163,神行加速机场品牌评测与购买指南：14元年付折算、120GB与新客优惠,8,6,6,fe7479d8973d
+/brands/sogoyun/,brand_profile,docs/brands/sogoyun/index.md,2148,2498,SOGO云机场品牌评测与购买指南：98元年付、九档产品与专属客户端,8,7,6,e099a9c3cb31
+/brands/speedworld/,brand_profile,docs/brands/speedworld/index.md,2317,2627,速界机场品牌评测与购买指南：25元150GB、VLESS与AI应用条件,9,8,6,856708e7be42
+/brands/tiziyun/,brand_profile,docs/brands/tiziyun/index.md,1859,2138,梯子云机场品牌评测与购买指南：自研客户端与通用订阅双支持、60GB年付,8,6,6,a8d2d6477250
+/brands/twilight/,brand_profile,docs/brands/twilight/index.md,2958,3254,暮光加速机场品牌评测与购买指南：九档套餐、BGP调度与不限时流量,9,9,6,287ade8d3fd5
+/brands/u1s1/,brand_profile,docs/brands/u1s1/index.md,2402,2720,U1S1机场品牌评测与购买指南：IPLC、20元120GB与1500GB大流量,10,9,6,6fdc8b89f233
+/brands/wavenet/,brand_profile,docs/brands/wavenet/index.md,2257,2545,浪网机场历史资料与现行核查：历史商业2000G、多周期价格及缺失流量,8,6,6,1d0b5a00a025
+/brands/weitu/,brand_profile,docs/brands/weitu/index.md,2631,2951,唯兔云机场品牌评测与购买指南：19.9元常规档、限量年付及Trojan,10,9,6,56d4eff45fa2
+/brands/worryfree/,brand_profile,docs/brands/worryfree/index.md,2255,2640,无忧链接机场品牌评测与购买指南：79元MINI、19元月付与专属客户端,9,7,6,a0c98ba6ff9e
+/brands/xiaoming-cloud/,brand_profile,docs/brands/xiaoming-cloud/index.md,1939,2201,小明 Cloud机场品牌评测与购买指南：5元600GB与365天总流量,9,7,6,f3c2a64db2fa
+/brands/xingdaomeng/,brand_profile,docs/brands/xingdaomeng/index.md,2748,3094,星岛梦机场品牌评测与购买指南：九档产品、1倍流量与多设备,9,9,6,747f7df75ed2
+/brands/yifanyun/,brand_profile,docs/brands/yifanyun/index.md,2032,2368,一翻云机场品牌评测与购买指南：三种协议、20元150GB与多档流量,8,7,6,41763ffc3787
+/brands/yunjiexian/,brand_profile,docs/brands/yunjiexian/index.md,1887,2165,云界线机场品牌评测与购买指南：低价60GB年付与双入口资料,8,6,6,1c44a2410e88
+/brands/yuzoucloud/,brand_profile,docs/brands/yuzoucloud/index.md,1889,2249,宇宙云机场历史资料与现行核查：历史96元年付、节点资料与信息核查,8,6,6,12e25e9bffee
+/clients/clash-meta-for-android/,client_profile,docs/clients/clash-meta-for-android/index.md,1106,1225,Clash Meta for Android客户端详解：Android规则配置、VPN权限及订阅、安装条件与常见问题,6,3,3,f99abdf86d5c
+/clients/clash-mi/,client_profile,docs/clients/clash-mi/index.md,1269,1402,Clash Mi客户端详解：跨平台Mihomo与YAML配置、安装条件与常见问题,6,3,3,18a395bfc60b
+/clients/clash-nyanpasu/,client_profile,docs/clients/clash-nyanpasu/index.md,1635,1776,Clash Nyanpasu客户端详解：桌面配置增强、内核与迁移、安装条件与常见问题,7,5,3,6003a6478189
+/clients/clash-party/,client_profile,docs/clients/clash-party/index.md,1242,1392,Clash Party客户端详解：项目更名、配置迁移及覆写、安装条件与常见问题,6,3,3,47c138072d34
+/clients/clash-verge-rev/,client_profile,docs/clients/clash-verge-rev/index.md,1423,1497,Clash Verge Rev客户端详解：Mihomo、Clash YAML、系统代理与TUN、安装条件与常见问题,7,5,3,cccc76bff889
+/clients/flclash/,client_profile,docs/clients/flclash/index.md,1638,1769,FlClash客户端详解：跨平台规则管理与Clash配置、安装条件与常见问题,7,5,3,4f37de13a168
+/clients/hiddify/,client_profile,docs/clients/hiddify/index.md,1663,1782,Hiddify客户端详解：跨平台多协议及配置导入、安装条件与常见问题,7,5,3,d5ad9ee1baed
+/clients/homeproxy/,client_profile,docs/clients/homeproxy/index.md,760,894,HomeProxy客户端详解：sing-box路由代理、固件与架构、安装条件与常见问题,6,3,3,4e550d0b1e04
+/clients/,client_profile,docs/clients/index.md,150,1285,28 款代理客户端档案总览,2,0,0,8666f57b9021
+/clients/karing/,client_profile,docs/clients/karing/index.md,1712,1841,Karing客户端详解：多订阅、路由规则与sing-box生态、安装条件与常见问题,7,5,3,45aa37d30128
+/clients/nekobox-android/,client_profile,docs/clients/nekobox-android/index.md,818,951,NekoBox for Android客户端详解：历史客户端、维护归档及迁移、安装条件与常见问题,6,3,3,5e478ea6cf83
+/clients/nikki/,client_profile,docs/clients/nikki/index.md,1483,1604,Nikki客户端详解：Mihomo透明代理与固件前置条件、安装条件与常见问题,7,5,3,7992b5df75c1
+/clients/oneclick/,client_profile,docs/clients/oneclick/index.md,785,929,OneClick客户端详解：轻量客户端与软件身份辨别、安装条件与常见问题,6,3,3,639233a5007d
+/clients/openclash/,client_profile,docs/clients/openclash/index.md,1618,1741,OpenClash客户端详解：路由器规则代理与依赖核查、安装条件与常见问题,7,5,3,9492a441b217
+/clients/passwall2/,client_profile,docs/clients/passwall2/index.md,743,865,PassWall2客户端详解：LuCI、多核心及访问控制、安装条件与常见问题,6,3,3,8762f43a5f84
+/clients/potatso/,client_profile,docs/clients/potatso/index.md,1199,1347,Potatso客户端详解：协议兼容、产品变化及软件付费、安装条件与常见问题,6,3,3,84a75801d895
+/clients/quantumult-x/,client_profile,docs/clients/quantumult-x/index.md,776,913,Quantumult X客户端详解：规则、请求重写、脚本与DNS、安装条件与常见问题,6,3,3,87c8169b041e
+/clients/shadowrocket/,client_profile,docs/clients/shadowrocket/index.md,1626,1745,Shadowrocket客户端详解：Apple设备规则代理、订阅及购买条件、安装条件与常见问题,7,6,3,4043e292e3a2
+/clients/sing-box-android/,client_profile,docs/clients/sing-box-android/index.md,746,880,sing-box for Android客户端详解：官方图形客户端与原生配置、安装条件与常见问题,6,3,3,4d2120ae5a8d
+/clients/sing-box-desktop/,client_profile,docs/clients/sing-box-desktop/index.md,804,942,sing-box for Desktop客户端详解：官方桌面客户端与核心程序区分、安装条件与常见问题,6,3,3,2cdaacda7cef
+/clients/sing-box-ios/,client_profile,docs/clients/sing-box-ios/index.md,783,924,sing-box for iOS客户端详解：Apple官方客户端、配置及分发状态、安装条件与常见问题,6,3,3,94341fa1ab2e
+/clients/sing-box-macos/,client_profile,docs/clients/sing-box-macos/index.md,750,884,sing-box for macOS客户端详解：Apple原生配置与独立安装包、安装条件与常见问题,6,3,3,30c99d680c09
+/clients/stash/,client_profile,docs/clients/stash/index.md,1544,1674,Stash客户端详解：Clash风格规则、策略组与覆写、安装条件与常见问题,7,5,3,da63db294c21
+/clients/streisand/,client_profile,docs/clients/streisand/index.md,747,875,Streisand客户端详解：多协议节点及Apple端版本条件、安装条件与常见问题,6,3,3,f4e0b9c2652b
+/clients/surge-ios/,client_profile,docs/clients/surge-ios/index.md,768,906,Surge 5客户端详解：移动端网络诊断、规则与授权、安装条件与常见问题,6,3,3,7f8d04f126a4
+/clients/surge-mac/,client_profile,docs/clients/surge-mac/index.md,745,876,Surge Mac客户端详解：桌面网络调试、授权及版本迁移、安装条件与常见问题,6,3,3,5736d91c45ea
+/clients/v2raya/,client_profile,docs/clients/v2raya/index.md,837,984,v2rayA客户端详解：Web管理、Linux主机及透明代理、安装条件与常见问题,6,3,3,7e3914061b8e
+/clients/v2rayn/,client_profile,docs/clients/v2rayn/index.md,1831,1968,v2rayN客户端详解：多核心、节点管理与配置格式、安装条件与常见问题,8,5,3,09bba88687b0
+/clients/v2rayng/,client_profile,docs/clients/v2rayng/index.md,1309,1406,v2rayNG客户端详解：Android节点管理、Xray与v2fly、安装条件与常见问题,7,5,3,7667cd9a81da
+/,home,docs/index.md,0,2275,Clash订阅软件推荐：先选对软件，再选适合的订阅服务,10,4,0,5a64850d613e
+/knowledge/bgp-transit/,cluster_knowledge,docs/knowledge/bgp-transit/index.md,2702,3027,BGP 多线调度与中转线路机制解析（三网接入、跨境转发与常见宣传拆解）,8,8,8,c47db096c2eb
+/knowledge/cores/,cluster_knowledge,docs/knowledge/cores/index.md,2259,2446,网络内核百科：Mihomo、sing-box 与 Xray-core 底层机制全解析,8,11,8,bab9012f8067
+/knowledge/dns/,cluster_knowledge,docs/knowledge/dns/index.md,2352,2351,DNS 解析机制、防泄漏与 Fake-IP vs Redir-Host 实操完全指南,7,10,8,78ce98bbcabe
+/knowledge/formats/,cluster_knowledge,docs/knowledge/formats/index.md,2161,2288,订阅与配置格式百科：Clash YAML、sing-box JSON、Base64 URI 与 Conf,7,13,8,099d613f65f6
+/knowledge/iepl-iplc/,cluster_knowledge,docs/knowledge/iepl-iplc/index.md,2650,2869,IEPL 与 IPLC 专线技术原理及标称边界（内网传输拓扑与 2.5Gbps 理性解读）,8,9,8,568cf882f873
+/knowledge/,hub_knowledge,docs/knowledge/index.md,6236,6514,网络技术与订阅原理百科（八层架构全解）,7,22,10,286aa27a9add
+/knowledge/metrics/,cluster_knowledge,docs/knowledge/metrics/index.md,2646,2824,网络性能指标与测速图科学读法（TLS RTT、HTTPS 延迟与 Mbps/MB/s 换算）,7,8,8,ed33ff736070
+/knowledge/protocols/,cluster_knowledge,docs/knowledge/protocols/index.md,2607,2849,代理传输协议：VLESS、Trojan、Shadowsocks、Hysteria 2 与 AnyTLS 全解,8,10,8,c4a0c0804f68
+/knowledge/regions-ip/,cluster_knowledge,docs/knowledge/regions-ip/index.md,2845,2990,节点地区、原生 IP、广播 IP 与机房 IP 风险深度辨析,7,8,8,202fe0d5547f
+/knowledge/vpn-vs-proxy/,cluster_knowledge,docs/knowledge/vpn-vs-proxy/index.md,2738,2958,VPN 软件与 Clash 代理客户端核心区别（工作层级、分流精度与解耦模型）,7,8,8,172aebbcae59
+/plans/budget/,cluster_plans,docs/plans/budget/index.md,2167,2347,低价机场与低预算套餐研究（20 元内 13 档真实月付审计）,6,8,8,b0b5f58fbd30
+/plans/deals/,cluster_plans,docs/plans/deals/index.md,2677,2882,机场优惠码与活动适用条件台账（27 组代码全核验与限制规则）,4,8,8,3bf3cf445885
+/plans/high-traffic/,cluster_plans,docs/plans/high-traffic/index.md,2609,2959,大流量机场套餐研究（300GB+ 至 1.6TB 选型与客户端兼容筛选）,5,8,8,97397ead8aa2
+/plans/,hub_plans,docs/plans/index.md,6296,7630,机场套餐价格数据库（231 条价格记录统一口径与实付对比）,7,18,10,0af39e3fc864
+/plans/monthly/,cluster_plans,docs/plans/monthly/index.md,2774,2959,月付套餐对比表（75 档实付价格升序与首月验证体系）,6,8,8,7181863f7bb6
+/plans/onetime/,cluster_plans,docs/plans/onetime/index.md,2563,2893,不限时与一次性流量套餐专题（30 档实付全表与灾备周期测算）,6,8,8,9f5adf667657
+/plans/price-history/,cluster_plans,docs/plans/price-history/index.md,2939,3097,历史价格档案与多周期快照（96 档历史记录与 11 项全库冲突溯源）,3,8,8,a25465bc0614
+/plans/ranking/,cluster_plans,docs/plans/ranking/index.md,2733,3945,客观套餐价格排行榜（132 档按实付人民币客观升序总表）,5,8,8,37d58e74a516
+/plans/yearly/,cluster_plans,docs/plans/yearly/index.md,2472,2664,年付套餐与折算月价对比（24 档实付总额与月重置口径解析）,7,8,8,fc905201dfba
+/resources/ai-office/,cluster_resources,docs/resources/ai-office/index.md,2343,2486,AI 办公知识与生产力应用工程指南,6,8,8,cc8c5b4c0abd
+/resources/ai-streaming-conditions/,cluster_resources,docs/resources/ai-streaming-conditions/index.md,2501,2531,AI 与流媒体使用条件及平台合规边界（HTTP 错误与地区政策拆解）,6,8,8,d105274a4f49
+/resources/ai-tools/,cluster_resources,docs/resources/ai-tools/index.md,2227,7880,AI 工具大全与使用条件数据库（45款）,6,8,8,6d055806f459
+/resources/dev-tools/,cluster_resources,docs/resources/dev-tools/index.md,1861,1946,静态建站、SEO 全栈工程与开发部署免费资源体系,6,11,8,457b75d9a94e
+/resources/free/,cluster_resources,docs/resources/free/index.md,1861,6149,免费资源与合法开源工具目录（48份）,5,8,8,55d2c0d3c1f3
+/resources/,hub_resources,docs/resources/index.md,5317,5467,实用资源、AI 工具与免费软件扩展中心,5,16,9,2e6a44bcb3ac
+/resources/network-testing/,cluster_resources,docs/resources/network-testing/index.md,2273,2375,合法免费网络测速、ASN 溯源与 DNS 诊断资源指南,5,8,8,29671fdcf2fd
+/search/,search,docs/search/index.md,56,140,全站中文全文检索,0,0,0,15c18de65637
+/sitemap/,html_sitemap,docs/sitemap/index.md,42,339,clash订阅软件 全站 HTML 网站地图,3,0,0,9dd7eefcd18e
+/software/android/,cluster_software,docs/software/android/index.md,4999,5064,Android 安卓代理客户端深度指南（8 款核验档案、APK 签名安全与迁移方案）,7,18,10,2926bd7aa283
+/software/,hub_software,docs/software/index.md,7366,8425,订阅软件选型总览与 28 款代理客户端核验数据库,11,19,10,de7e560d20d1
+/software/ios/,cluster_software,docs/software/ios/index.md,5101,5227,iOS / iPadOS 苹果代理客户端深度指南（11 款核验档案与 App Store 选购全解）,7,15,10,10d438ab7e57
+/software/linux/,cluster_software,docs/software/linux/index.md,3508,3386,Linux 代理客户端与透明代理深度指南（10 款核验档案与服务端/桌面实操）,7,18,10,670315ede0e6
+/software/macos/,cluster_software,docs/software/macos/index.md,4127,3975,macOS 苹果电脑代理客户端深度指南（11 款核验档案与 M 芯片/Intel 选型实战）,6,21,10,fc7766aa5163
+/software/proprietary-clients/,cluster_software,docs/software/proprietary-clients/index.md,5157,5252,机场自研专属客户端与通用订阅研究（优缺点、锁生态风险与 34 品牌政策盘点）,5,20,10,0d4d2de3a075
+/software/router/,cluster_software,docs/software/router/index.md,4307,4295,OpenWrt / 软路由代理客户端深度指南（5 款核验档案与固件兼容实战）,7,14,10,0ec9306d7dcc
+/software/third-party-comparison/,cluster_software,docs/software/third-party-comparison/index.md,4323,4669,第三方通用代理客户端横向比较研究（28 款软件多维矩阵与阵营取舍）,6,17,10,6e38bb8e5575
+/software/windows/,cluster_software,docs/software/windows/index.md,4807,4528,Windows 代理软件与 Clash 客户端深度指南（10 款核验档案与系统配置实战）,7,21,10,81045c93bd63
+/subscription/clash-verge-rev/,cluster_subscription,docs/subscription/clash-verge-rev/index.md,4178,3926,Clash Verge Rev 订阅导入、规则覆写与 TUN 实战配置完全教程,6,15,10,5cb6ce67840c
+/subscription/client-provider-relation/,cluster_subscription,docs/subscription/client-provider-relation/index.md,5025,5289,客户端软件与机场服务商的关系解析（软件买断费 vs 节点服务费拆账指南）,7,13,10,7abe2476cadb
+/subscription/format-compatibility/,cluster_subscription,docs/subscription/format-compatibility/index.md,3863,4436,订阅格式兼容性深度研究（Clash YAML vs sing-box JSON vs URI/Base64 vs Conf）,7,14,10,7f2d4b1a226c
+/subscription/,hub_subscription,docs/subscription/index.md,5928,6369,Clash 订阅完全指南：格式标准、Mihomo 内核与安全管理,7,20,10,0b021dd900ba
+/subscription/management/,cluster_subscription,docs/subscription/management/index.md,4208,4142,Clash 订阅管理、多机场热备切换与配置迁移安全规范,6,15,10,1f14448385af
+/subscription/mihomo/,cluster_subscription,docs/subscription/mihomo/index.md,3569,3686,Mihomo 内核深度解析：原 Clash.Meta 演进、协议支持与客户端生态关系,7,19,10,b5551533fb8c
+/subscription/privacy-protection/,cluster_subscription,docs/subscription/privacy-protection/index.md,4598,4560,Clash 订阅隐私保护、防凭据泄露与下载安全全攻略,6,16,10,201a6fb5a8b9
+/subscription/update-issues/,cluster_subscription,docs/subscription/update-issues/index.md,4483,4531,Clash 订阅更新失败与拉取异常全面排查手册（保护配置安全不丢规则）,5,20,10,4c31d16d42cc
+/tools/brand-compare/,tool_page,docs/tools/brand-compare/index.md,1876,2441,机场品牌横向比较器,5,8,8,fcf079c531cf
+/tools/client-selector/,tool_page,docs/tools/client-selector/index.md,1767,2935,客户端选型工作台,6,10,8,f58fd2532814
+/tools/compatibility/,tool_page,docs/tools/compatibility/index.md,1985,2580,订阅兼容性查询工作台,5,10,8,868ac426c4c9
+/tools/diagnostics/,tool_page,docs/tools/diagnostics/index.md,1652,2204,网络故障分层诊断助手,5,8,8,dd36fc1735cd
+/tools/evidence-coverage/,tool_page,docs/tools/evidence-coverage/index.md,1926,2666,事实证据完整度查询工作台,5,8,8,5627c20d6f0d
+/tools/,hub_tools,docs/tools/index.md,5203,6465,交互式消费决策与诊断工具工作台（10 项实用工具）,7,15,9,ce134521de22
+/tools/onetime-calculator/,tool_page,docs/tools/onetime-calculator/index.md,1782,2033,一次性流量使用周期计算器,5,9,8,840f3dcf6f90
+/tools/plan-filter/,tool_page,docs/tools/plan-filter/index.md,1973,3185,套餐预算与流量筛选器,6,8,8,ad0586b1c347
+/tools/short-drama-cost/,tool_page,docs/tools/short-drama-cost/index.md,2040,2330,AI 短剧与 AI 漫剧制作成本估算计算器,5,9,8,2949902e1bf5
+/tools/software-cost/,tool_page,docs/tools/software-cost/index.md,1925,2202,软件费用与服务费比较器,5,9,8,c4436b3d580c
+/tools/traffic-calculator/,tool_page,docs/tools/traffic-calculator/index.md,2026,2276,月度流量需求计算器,6,9,8,940398437376
+/troubleshooting/client-startup/,cluster_troubleshooting,docs/troubleshooting/client-startup/index.md,2282,2709,客户端启动异常与闪退排查手册（WebView2、端口占用与配置隔离）,8,11,8,b7eebd586726
+/troubleshooting/dns-failure/,cluster_troubleshooting,docs/troubleshooting/dns-failure/index.md,2175,2642,DNS 故障与域名无法解析排查指南（Fake-IP 污染、内网失联与 DoH 防泄漏修复）,8,10,8,43d267d0b345
+/troubleshooting/,hub_troubleshooting,docs/troubleshooting/index.md,5811,6171,网络故障诊断与消费避坑总览（五层安全排错剧本）,5,20,10,2c9128de9143
+/troubleshooting/node-timeout/,cluster_troubleshooting,docs/troubleshooting/node-timeout/index.md,2474,3010,节点全部超时或无法握手指纹排查剧本（时钟误差、额度归零与内核版本检查）,7,10,8,aa86f14bbb7e
+/troubleshooting/proxy-conflict/,cluster_troubleshooting,docs/troubleshooting/proxy-conflict/index.md,2223,2691,多款代理软件同时运行的端口与路由冲突处理（SwitchyOmega、多客户端与旁路由防撞）,7,10,8,25b53fbb1a5d
+/troubleshooting/security-privacy/,cluster_troubleshooting,docs/troubleshooting/security-privacy/index.md,2886,3403,假冒客户端识别、隐私保护与消费避坑全面攻略（防木马/防锁机/防盗流/防虚假排名）,7,8,8,ec7d8e6c25c4
+/troubleshooting/subscription-failed/,cluster_troubleshooting,docs/troubleshooting/subscription-failed/index.md,2481,2973,订阅更新失败与拉取错误排查手册（自循环超时、HTTP 状态码与脱敏探测）,7,8,8,8d73cda35728
+/troubleshooting/system-proxy/,cluster_troubleshooting,docs/troubleshooting/system-proxy/index.md,2104,2381,系统代理异常与关闭后全网断网恢复指南（ ERR_PROXY_CONNECTION_FAILED 急救）,8,11,8,363ac6940df0
+/troubleshooting/tun-mode/,cluster_troubleshooting,docs/troubleshooting/tun-mode/index.md,2267,2651,TUN 虚拟网卡兼容性与权限冲突排除指南（Service Mode、企业 VPN 与路由抢占）,8,9,8,e40d8c3874cc
+/troubleshooting/unstable-speed/,cluster_troubleshooting,docs/troubleshooting/unstable-speed/index.md,2530,2965,晚高峰降速与速度波动诊断手册（区分家宽瓶颈、QUIC 丢包与跨省路由抖动）,8,8,8,f1f61cce2954

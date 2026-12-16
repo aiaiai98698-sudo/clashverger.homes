@@ -1,0 +1,123 @@
+{
+  "cores": [
+    {
+      "id": "mihomo",
+      "name": "Mihomo (原 Clash.Meta)",
+      "type": "核心引擎",
+      "formats": [
+        "Clash YAML"
+      ],
+      "protocols": [
+        "Shadowsocks",
+        "VMess",
+        "VLESS",
+        "Trojan",
+        "Hysteria 2",
+        "TUIC",
+        "AnyTLS"
+      ],
+      "notes": "Clash Verge Rev、FlClash、Clash Mi、OpenClash、Nikki 等主流图形客户端采用的核心。"
+    },
+    {
+      "id": "sing-box",
+      "name": "sing-box",
+      "type": "通用代理平台内核",
+      "formats": [
+        "sing-box JSON"
+      ],
+      "protocols": [
+        "VLESS",
+        "VMess",
+        "Trojan",
+        "Shadowsocks",
+        "Hysteria 2",
+        "TUIC"
+      ],
+      "notes": "被 Hiddify、Karing、SFA/SFI/SFM 及 HomeProxy 等采用，配置语法与 Clash YAML 不同。"
+    },
+    {
+      "id": "xray-core",
+      "name": "Xray-core",
+      "type": "核心引擎",
+      "formats": [
+        "Xray JSON",
+        "URI/Base64"
+      ],
+      "protocols": [
+        "VLESS",
+        "VMess",
+        "Trojan",
+        "Shadowsocks"
+      ],
+      "notes": "常见于 v2rayN、v2rayNG、v2rayA 与 PassWall2，擅长 XTLS/Reality 传输。"
+    },
+    {
+      "id": "clash-legacy",
+      "name": "原版 Clash 内核（历史归档）",
+      "type": "历史核心",
+      "formats": [
+        "基础 Clash YAML"
+      ],
+      "protocols": [
+        "Shadowsocks",
+        "VMess",
+        "Trojan"
+      ],
+      "notes": "已停止维护，不支持 VLESS、Hysteria 2 等新协议，切勿与 Mihomo 混用。"
+    }
+  ],
+  "protocols": [
+    {
+      "id": "vless",
+      "name": "VLESS",
+      "notes": "轻量无状态传输协议，常配合 TLS/XTLS/Reality 使用；光速云、极连云、光年梯等均在资料中列出。"
+    },
+    {
+      "id": "shadowsocks",
+      "name": "Shadowsocks (SS)",
+      "notes": "经典加密代理协议，兼容性极广；2026-08-11 测速包中多数节点为 Shadowsocks。"
+    },
+    {
+      "id": "trojan",
+      "name": "Trojan",
+      "notes": "基于 TLS 伪装 HTTPS 流量，常见于唯兔云、全球云、一翻云等品牌资料。"
+    },
+    {
+      "id": "vmess",
+      "name": "VMess",
+      "notes": "V2Ray 传统加密协议，依赖系统时间同步，部分老牌机场与 OneClick/v2rayN 支持。"
+    },
+    {
+      "id": "hysteria2",
+      "name": "Hysteria 2",
+      "notes": "基于 QUIC/UDP 的高性能拥塞控制协议，需客户端与内核（Mihomo/sing-box/Xray 新版）明确支持。"
+    },
+    {
+      "id": "anytls",
+      "name": "AnyTLS",
+      "notes": "在光速云 2026-08-19 实测截图中出现的电信优化节点协议类型。"
+    }
+  ],
+  "formats": [
+    {
+      "id": "clash-yaml",
+      "name": "Clash YAML (.yaml/.yml)",
+      "notes": "包含 proxies、proxy-groups、rules 的完整配置文件格式，Clash Verge Rev/FlClash/Stash/OpenClash 直接使用。"
+    },
+    {
+      "id": "sing-box-json",
+      "name": "sing-box JSON (.json)",
+      "notes": "sing-box 原生配置文件格式，字段规范与 Clash YAML 不互通，需官方/转换器或原生客户端支持。"
+    },
+    {
+      "id": "uri-base64",
+      "name": "节点 URI / Base64 订阅",
+      "notes": "以 vless://、ss://、trojan:// 拼接并 Base64 编码的通用节点列表，v2rayN/v2rayNG/Shadowrocket 可解析，但不含分流策略组。"
+    },
+    {
+      "id": "rule-conf",
+      "name": "Surge / Quantumult X .conf",
+      "notes": "Apple 生态专用规则配置格式，独立于 Clash YAML，部分机场需转换或专链导入。"
+    }
+  ]
+}

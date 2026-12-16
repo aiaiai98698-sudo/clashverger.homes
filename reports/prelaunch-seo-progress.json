@@ -1,0 +1,53 @@
+{
+  "project": "clash订阅软件",
+  "domain": "https://clashverger.homes",
+  "framework": "VitePress 1.6.4 + Vue 3 + TypeScript + Pagefind 1.3.0 (zh Extended)",
+  "packageManager": "npm",
+  "buildCommand": "npm run build",
+  "outputDir": "docs/.vitepress/dist",
+  "phase": "awaiting-deployment",
+  "updatedAt": "2026-12-16T23:59:30+08:00",
+  "domainSource": "Project V41.0 Master Specification + docs/.vitepress/config.mts SITE_URL",
+  "indexPolicy": {
+    "defaultProductionRule": "process.env.INDEXABLE !== 'false' -> index, follow",
+    "stagingOverrideSupported": "INDEXABLE=false npm run build (outputs Disallow: /, empty sitemap, noindex meta, X-Robots-Tag: noindex, nofollow in dist/_headers without dirtying tracked public defaults)",
+    "noindexRoutes": ["/404.html", "/search/"]
+  },
+  "baselineCounts": {
+    "totalHtmlPages": 153,
+    "indexablePages": 151,
+    "noindexPages": 2,
+    "sitemapUrls": 151,
+    "totalBuiltHanChars": 485040,
+    "guangsuyunHanChars": 9863,
+    "pagefindIndexedWords": 65484,
+    "keywordMapRows": 2676,
+    "affiliateLinksChecked": 91,
+    "internalLinksChecked": 21367,
+    "maxClickDepthFromHome": 2,
+    "orphanUrls": 0,
+    "largestJsChunkKb": 285.0
+  },
+  "verificationSummary": {
+    "npmRunCheck": "PASS",
+    "npmRunBuildProdCandidate": "PASS",
+    "npmRunBuildStagingNoindex": "PASS",
+    "npmRunTest": "PASS",
+    "npmRunAudit": "PASS",
+    "npmRunAuditContent": "PASS",
+    "npmRunAuditPrelaunch": "PASS",
+    "npmRunTestBrowser": "PASS",
+    "npmRunIndexnowDry": "PASS",
+    "preventiveAuditV2Retest": "PASS (FIND-001..FIND-008 resolved)",
+    "productionHttpCheck": "NOT_RUN (awaiting deployment authorization)",
+    "searchPlatformVerification": "NOT_RUN (awaiting platform credentials & live site)"
+  },
+  "pendingManualSteps": [
+    "Confirm Cloudflare Pages project or Apache server deployment target",
+    "Configure DNS A/CNAME records & SSL/TLS (www 301 -> apex https://clashverger.homes/)",
+    "Execute authorized deployment (git push or static upload of docs/.vitepress/dist/)",
+    "Verify live production HTTP status, headers, /robots.txt, /sitemap.xml, and /404.html",
+    "Supply Google/Bing/Baidu/Shenma verification tokens as build env vars or DNS TXT",
+    "Submit https://clashverger.homes/sitemap.xml and optional IndexNow incremental updates"
+  ]
+}
